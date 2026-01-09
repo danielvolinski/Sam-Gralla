@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 10 Maxwell's equations (flat spacetime)</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 10 Maxwell&apos;s equations (flat spacetime)" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-12-05T21:47:50.090118800" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=SzDlEIY1JjY&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=10">Video 10 Maxwell's equations (flat spacetime)</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">We've introduced this whole framework of Lorentz tensors, tensors in the Universe where the only coordinate transformations allowed are Lorentz transformations and now I want to show you what this does for us and the first example that we're going to do is <a class="Internet20link" href="https://en.wikipedia.org/wiki/Maxwell&apos;s_equations">Maxwell's equations</a>. Maxwell's equations you're used to from a form like this, I can never remember all the signs so I'm just copying them down:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">Maxwell's equations→ <math><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mrow><mtable><mtr><mtd columnalign="right"><mrow><mrow><mrow><mo stretchy="false">∇</mo><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mi>t</mi></msub></mrow><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow></mtd><mtd><mrow><mrow></mrow><mo stretchy="false">=</mo><mrow></mrow></mrow></mtd><mtd columnalign="left"><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mtd></mtr><mtr><mtd columnalign="right"><mrow><mo stretchy="false">∇</mo><mo stretchy="false">⋅</mo><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow></mtd><mtd><mrow><mrow></mrow><mo stretchy="false">=</mo><mrow></mrow></mrow></mtd><mtd columnalign="left"><mi>ρ</mi></mtd></mtr><mtr><mtd columnalign="right"><mrow><mrow><mrow><mo stretchy="false">∇</mo><mo stretchy="false">×</mo><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mi>t</mi></msub></mrow><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></mtd><mtd><mrow><mrow></mrow><mo stretchy="false">=</mo><mrow></mrow></mrow></mtd><mtd columnalign="left"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="right"><mrow><mo stretchy="false">∇</mo><mo stretchy="false">⋅</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></mtd><mtd><mrow><mrow></mrow><mo stretchy="false">=</mo><mrow></mrow></mrow></mtd><mtd columnalign="left"><mn>0</mn></mtd></mtr></mtable></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText0">1</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">I'm using different units there might be a <math><mrow><mn>4</mn><mi>π</mi><msub><mi>ε</mi><mn>0</mn></msub></mrow></math> , I never remember where those go, it's just a choice of units so in this case we're using units where it's just the charge density <math><mi>ρ</mi></math> . It doesn't matter, it's some units I don't know the name. These equations have a symmetry that you probably don't think about very much which is rotational symmetry. These are Cartesian coordinates of the vectors but if I do a rotation and I express <math><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> and gradient in the new coordinate system, automatically the equations take exactly the same form. I could put a prime on every quantity to mean the rotated thing but it's automatically going to take exactly the same form. I'm not going to generate new terms by rotations and that's basically obvious and not emphasized because the whole point of drawing these little arrows above symbols and introducing vectors and telling you that you're only allowed to do divergence and curl as derivatives of vectors is because those are the only operations that play nice with rotations. If I had written, if I had added the term <math><mrow><msub><mo stretchy="false">∂</mo><mi>x</mi></msub><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow></math> , that's not going to play nice with rotations because what is, right? The god-given direction that way? It would have a preferred direction in it so Maxwell's equations don't have anything like this because that make reference to a preferred orientation of space and the mathematical expression is if I worked very hard and did a rotation and wrote the components again I would get the same exact equations so what we say then is that the rotational symmetry is manifest in the notation so manifest just means obvious in the notation. The little arrow, the curl thing and the divergence thing, these things are defined so that rotational symmetry is always preserved.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now there's another symmetry of these equations which is really not manifest and that's Lorentz boost symmetry so this is part of how special relativity was actually discovered thinking about these equations so on the other hand Lorentz boost symmetry is not manifest, it's just you can't see it's totally mysterious, you have to work it out and so if you go to back to the definition how you're going to introduce these things like charges and currents and how they're going to source or rather electric and negative fields we don't need to worry about charges and currents if you go back to definition electromagnetic fields in terms of some physical operation like motion of a test charge or something like that and you ask what are my new electric and magnetic fields in a new Lorentz frame, you have some very complicated expression so for example if we tried, if we introduced:</p>
+    <p class="Standard"> </p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mover accent="true"><mrow><mi>E</mi><mi>'</mi></mrow><mo stretchy="false">⃗</mo></mover><mo stretchy="false">=</mo><mi>γ</mi></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">+</mo><mrow><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>γ</mi><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">⋅</mo><mover accent="true"><mi>v</mi><mo stretchy="false">^</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mover accent="true"><mi>v</mi><mo stretchy="false">^</mo></mover></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(2)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We're never going to use this formula but it's good to write it down for effect so you can see how complicated it is. This is <math><mover accent="true"><mi>v</mi><mo stretchy="false">^</mo></mover></math> , the direction of the velocity we do the boost. We introduce these two things</p>
+    <p class="Standard"> </p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mover accent="true"><mrow><mi>B</mi><mi>'</mi></mrow><mo stretchy="false">⃗</mo></mover><mo stretchy="false">=</mo><mi>γ</mi></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">−</mo><mrow><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">×</mo><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>γ</mi><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">⋅</mo><mover accent="true"><mi>v</mi><mo stretchy="false">^</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mover accent="true"><mi>v</mi><mo stretchy="false">^</mo></mover></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">These are the formulas and you can go look in your E&amp;M textbook for how you express <math><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> in a new frame and they're quite complicated but the claim is, if you plug them in there and do a lot of work calculate you'll get the same equations with primes. That's it, you just put a prime on <math><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> . That is not obvious and that's a problem because … you have a question? Do space and time derivatives under a Lorentz transformation? That's true, yes,  <math><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><mi>x</mi></mrow></mrow></math> will have some behavior because there's an <math><mi>x</mi></math> there so there will be a prime on the derivative operator as well, yes. We talked about how taking a derivative adds an index so it's the it's the same idea. You go through that whole exercise and you find the same equations with a prime on <math><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> and grad and so that's an issue because that might be an important property of these equations right if you're writing down like a new theory of Physics you really want to understand the symmetries present in your equations and the tensor notation is going to do this so what we'll demonstrate now is that if we introduce this <a class="Internet20link" href="https://en.wikipedia.org/wiki/Electromagnetic_tensor">Field strength tensor</a> that encodes the electric and magnetic fields in the same way that we talked about last time then Maxwell's equations are just tensor equations and you'll then just from the notation because we established all these rules of notation that the they'll hold in any Lorentz frame with the same form all right so let's see how we do that. I need transformation laws for <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mi>ρ</mi></math> as well in this case I won't write them out but since I put them in they will also have transformation laws so what we want to do is start translating these Maxwell's equations up here into a tensor notation. The first thing I'm going to point out is that for two vectors <math><mover accent="true"><mi>A</mi><mo stretchy="false">⃗</mo></mover></math> and <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> , the cross product <math><mrow><mover accent="true"><mi>A</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></math> , I'm going to write it in vector notation, the i<span style="font-size:58%;vertical-align:super">th</span> component is:</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>A</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><msubsup><mi>ε</mi><mrow><mphantom><mi>i</mi></mphantom><mstyle mathcolor="blue"><mi>j</mi></mstyle><mstyle mathcolor="blue"><mi>k</mi></mstyle></mrow><mstyle mathcolor="red"><mi>i</mi></mstyle></msubsup></mrow><mspace width="0.5em"></mspace><msup><mi>A</mi><mstyle mathcolor="blue"><mi>j</mi></mstyle></msup><mspace width="0.5em"></mspace><msup><mi>B</mi><mstyle mathcolor="blue"><mi>k</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(4)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is that Levi-Civita tensor we introduced last time, I guess I should probably make it lower since our vectors are conventionally. Now I'm raising and lowering with <math><msup><mi>δ</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup></math> which is the spatial metric. The convention is that spatial indices <math><mi>i</mi></math> and <math><mi>j</mi></math> run over just <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mn>1</mn><mi>,</mi><mn>2</mn><mi>,</mi><mn>3</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> so that's just a nice way of writing the cross product so we can start getting closer to the index notation. You'll flip signs if you're using the Minkowski metric. This is a nice notation so now what we can do is we can take this equation here, 1<span style="font-size:58%;vertical-align:super">st</span> in <a href="#seqrefText0">(1)</a>, I think that's the one I'm starting with and we can rewrite <math><mrow><mo stretchy="false">∇</mo><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></math> we're going to write that as:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">1<span style="font-size:58%;vertical-align:super">st</span>→ <math><mrow><msup><mi>ε</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>j</mi></mstyle><mstyle mathcolor="blue"><mi>k</mi></mstyle></mrow></msup><mspace width="0.5em"></mspace><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>j</mi></mstyle></msub><mrow><msub><mi>B</mi><mstyle mathcolor="blue"><mi>k</mi></mstyle></msub><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mn>0</mn></msub></mrow><mrow><msup><mi>E</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText4">5</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's the first term here that's the i<span style="font-size:58%;vertical-align:super">th</span> component of <math><mrow><mo stretchy="false">∇</mo><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></math> and then the second term is just the time derivative and I'm going to write that as the 0<span style="font-size:58%;vertical-align:super">th </span>derivative because remember our convention is 0 is the time coordinate and we want to get close to index notation. That's one equation, let's just keep going. The next equation is 2<span style="font-size:58%;vertical-align:super">nd</span> in <a href="#seqrefText0">(1)</a>, how do we write <math><mrow><mo stretchy="false">∇</mo><mo stretchy="false">⋅</mo><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover></mrow></math> in index notation? Well, that's just:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">2<span style="font-size:58%;vertical-align:super">nd</span>→ <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>i</mi></mstyle></msub><mrow><msup><mi>E</mi><mstyle mathcolor="blue"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mi>ρ</mi><mo stretchy="false">=</mo><msup><mi>J</mi><mn>0</mn></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText5">6</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">With a bit of knowledge of the answer, instead of <math><mi>ρ</mi></math> , I'm going to write it as <math><msup><mi>J</mi><mn>0</mn></msup></math> . What's <math><msup><mi>J</mi><mn>0</mn></msup></math> ? Well, I'm introducing now <math><msup><mi>J</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> a four vector composed of:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>J</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><mi>,</mi><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That is <math><mi>ρ</mi></math> and the three spatial components of the current <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> so we're sandwiching the charge density <math><mi>ρ</mi></math> with the current density <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> in the four vector <math><msup><mi>J</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and you'll see why because that's what works. Then we have to keep going, the next equation on the list at the top of the screen, 3<span style="font-size:58%;vertical-align:super">rd</span> in <a href="#seqrefText0">(1)</a>, so same idea:</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">3<span style="font-size:58%;vertical-align:super">rd</span>→ <math><mrow><msup><mi>ε</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>j</mi></mstyle><mstyle mathcolor="blue"><mi>k</mi></mstyle></mrow></msup><mspace width="0.5em"></mspace><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>j</mi></mstyle></msub><mrow><msub><mi>E</mi><mstyle mathcolor="blue"><mi>k</mi></mstyle></msub><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mn>0</mn></msub></mrow><mrow><msup><mi>B</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText7">8</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Then the last one, 4<span style="font-size:58%;vertical-align:super">th</span> in <a href="#seqrefText0">(1)</a>:</p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">4<span style="font-size:58%;vertical-align:super">th</span>→ <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>i</mi></mstyle></msub><mrow><msup><mi>B</mi><mstyle mathcolor="blue"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText8">9</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">All I've done is switched to index notation and now is where that Field strength tensor comes in that, we wrote out last time if we were clever we could notice that this thing is becoming a good space-time tensor if we introduce and last time I wrote it as a matrix, this time I'm going to write it as:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>E</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText9">10</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Is the electric field so this is just my creation of a Field strength tensor <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></math> , the 0 i<span style="font-size:58%;vertical-align:super">th</span> components are going to be <math><msup><mi>E</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></math> , it's an anti-symmetric tensor. Just notation, no, there's no metric, I haven't put any metric at all, this is a down index, we'll never lower the index on the coordinate, I will hopefully never write <math><msub><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub></math> because coordinates are only vectors in Lorenz frames and flat space-time,  <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> just lists the coordinates. Then the components of <math><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></math> , that I wrote down last time can be expressed as:</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>ε</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle><mstyle mathcolor="blue"><mi>k</mi></mstyle></mrow></msup></mrow><mspace width="0.5em"></mspace><mrow><msub><mi>B</mi><mstyle mathcolor="blue"><mi>k</mi></mstyle></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>j</mi></mstyle><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText10">11</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This now defines my Field strength tensor <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></math> so this thing together, <a href="#seqrefText9">(10)</a> and <a href="#seqrefText10">(11)</a>, defines <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></math> . I might have raised or lowered indices last time, it doesn't matter, we're now freely raising and lowering indices using the metric I just have to make sure I got my signs in however I define it. We have the four Maxwell equations here <a href="#seqrefText4">(5)</a>, <a href="#seqrefText5">(6)</a> and <a href="#seqrefText7">(8)</a>, <a href="#seqrefText8">(9)</a> and now we need to start using our Field strength tensor so let's see what we have here, well, I've got <a href="#seqrefText4">(5)</a> here, is going to be the same thing as <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup></math> but there's a derivative here so if I imagine pulling the <math><mi>ε</mi></math> and this will become:</p>
+    <p class="Standard"> </p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>j</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mn>0</mn></msub></mrow><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText11">12</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The diagonal is 0 because <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></math> is anti-symmetric, good point. Strictly speaking I should say it's anti- symmetric so now <math><msup><mi>F</mi><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> has to be zero because it's anti-symmetric thank you! That is important I appreciate those corrections, I mean Maxwell's equations would be true for no source and current. What happens to <math><mrow><msub><mo stretchy="false">∂</mo><mn>0</mn></msub><msup><mi>E</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></math> ? Well, I can't do much yet except I can plug in <math><mrow><msub><mo stretchy="false">∂</mo><mn>0</mn></msub><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup></mrow></math> . That's what happens to the 1<span style="font-size:58%;vertical-align:super">st</span> equation but we're going to do it to all of them. Now, let's finish working on this one so let's work on this equation <a href="#seqrefText11">(12)</a> and so now we just notice that we need to flip the indices, we're almost at a sum here so I'm going to change this from <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mn>0</mn><mi>,</mi><mi>i</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> to <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mi>i</mi><mi>,</mi><mn>0</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> . I'm allowed to do that because <math><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></math> is anti-symmetric and then I'm going to leave:</p>
+    <p class="Standard"> </p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>j</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mn>0</mn></msub></mrow><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText12">13</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we notice <a href="#seqrefText12">(13)</a> is a sum from 1 to 3 but this is the missing zero so what I mean by that is this left hand side is <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mrow></msup></mrow></math> . I mean think about it, if I write it out this is a sum over <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mn>0</mn><mi>,</mi><mn>1</mn><mi>,</mi><mn>2</mn><mi>,</mi><mn>3</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> so the first term where <math><mrow><mi>μ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> , well that's just the term on the right here and the next terms where <math><mrow><mi>μ</mi><mo stretchy="false">=</mo><mi>i</mi></mrow></math> , could call it <math><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></math>  where <math><mrow><mi>i</mi><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mn>1</mn><mi>,</mi><mn>2</mn><mi>,</mi><mn>3</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math> , well that's just the term on the left.  <math><mo stretchy="false">∂</mo></math> means time derivative, the derivative is naturally downstairs. The definition of <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><mo stretchy="false">≝</mo><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow></mrow></math> . I'm not going to lower the index on the coordinate so <math><mrow><msup><mi>x</mi><mn>0</mn></msup><mo stretchy="false">=</mo><mi>t</mi></mrow></math> and <math><mrow><msub><mo stretchy="false">∂</mo><mn>0</mn></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mrow></mrow></math> . That's what happened on the left hand side, on the right hand side I still have <math><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></math> and that's all for that equation:</p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText13">14</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now let's do the next equation here, 2<span style="font-size:58%;vertical-align:super">nd</span> in <a href="#seqrefText0">(1)</a>, let's do this one so what can we turn that into:</p>
+    <p class="Standard"> </p>
+    <table id="Table15table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>i</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="blue"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mn>0</mn></msup></mrow><mi>→</mi><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mn>0</mn></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText14">15</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now the point is this is the spatial components of an equation and <a href="#seqrefText13">(14)</a> is the time component of the equation and the combined equation is:</p>
+    <table id="Table16table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText15">16</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's because here <a href="#seqrefText14">(15)</a>, we have <math><mrow><mi>ν</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> , this is the <math><mrow><mi>ν</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> component of that equation <a href="#seqrefText13">(14)</a> and this is the  <math><mrow><mi>ν</mi><mo stretchy="false">=</mo><mi>i</mi></mrow></math> component of that equation. That's a missing step, that's a good point, I should first change this to <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mi>J</mi><mn>0</mn></msup></mrow></mrow></math> because <math><mrow><msup><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> , thank you, these are things that I've done it so much I don't notice these steps so I appreciate that so that is conceptually a missing step and then the two equations are the <math><mrow><mi>ν</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> and <math><mrow><mi>ν</mi><mo stretchy="false">=</mo><mi>i</mi></mrow></math> component so what we've done is combine the first two Maxwell's equations so <a href="#seqrefText15">(16)</a> are the first two Maxwell equations and it follows the rules of tensor notation. I've got one downstairs <math><mi>μ</mi></math> , one upstairs <math><mi>μ</mi></math> , they're summed over and I've got one upstairs <math><mi>ν</mi></math> on each side, that's a free index so we know instantly that those two equations by themselves, those first two equations are invariant under Lorentz transformations, just from the notation we were able to write it in a way where the notation is consistent and now if you want to check, you can plug in your <math><mi>γ</mi></math> and <math><mi mathvariant="normal">Λ</mi></math> matrices and they'll line up and the inverse matrices will cancel out and so forth and so you can write this, it takes the same form in every Lorenz frame. I'm doing this like really slowly but conceptually this is basically what you do to do physics in curve space-time: you take laws of physics in flat space you write them in an invariant looking form and then you say this is going to hold in curved space-time too with the same form. We haven't done that last step yet but this is preparation for it.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">This works, I don't know historically but I think this works is as good an argument as you're going to get at the classical level you can, when you think of Quantum field theory, you can think about the Gauge symmetry of the vector field and spin one field there's another way to get it but I think classically you just have Maxwell's equations and you notice this is the way to write them so that the Symmetry is manifest. You're going to do that on the homework, the other equation so on the homework you're going to prove that the 3<span style="font-size:58%;vertical-align:super">rd</span> and 4<span style="font-size:58%;vertical-align:super">th</span> Maxwell's equations become the following:</p>
+    <p class="Standard"> </p>
+    <table id="Table17table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>α</mi></mstyle></msub><mrow><msub><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>β</mi></mstyle><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow></msub><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>γ</mi></mstyle></msub></mrow><mrow><msub><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>β</mi></mstyle></msub></mrow><mrow><msub><mstyle mathvariant="sans-serif"><mi>F</mi></mstyle><mrow><mstyle mathcolor="red"><mi>γ</mi></mstyle><mstyle mathcolor="red"><mi>α</mi></mstyle></mrow></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(17)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Those are cyclic permutation. Now we know Maxwell's equations are invariants under Lorenz transformations and we've had some exercise in converting notation to the notation we're going to be forced to use in curve space-time.</p>
+    <p class="Standard"> </p>
+    <p class="Standard"> </p>
+  </body>
+</html>

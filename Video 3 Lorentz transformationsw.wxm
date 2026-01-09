@@ -1,0 +1,281 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 16.04.2 ] */
+
+/* [wxMaxima: title   start ]
+Video 3 Lorentz transformations
+   [wxMaxima: title   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\hypersetup{pdfauthor={Daniel Volinski},
+            pdftitle={Lorentz transformations},
+            pdfsubject={General Relativity},
+            pdfkeywords={Sam Gralla}}
+
+Based on Sam Gralla Video
+\href{https://www.youtube.com/watch?v=TAuLGLGYfIY&list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&index=3}
+{Video 3 Lorentz transformations}
+
+Written by Daniel Volinski at \href{mailto:danielvolinski@yahoo.es}{danielvolinski@yahoo.es}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+info:build_info()$info@version;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+reset()$kill(all)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+load(linearalgebra)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('itensor,'version)=false then load(itensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('ctensor,'version)=false then load(ctensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('format,'version)=false then load(format)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+declare(trigsimp,evfun)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: page break    ] */
+
+/* [wxMaxima: input   start ] */
+η:matrix([-1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1])$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+R:matrix([1,0,0,0],[0,cos(θ),sin(θ),0],[0,-sin(θ),cos(θ),0],[0,0,0,1])$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+Λ:matrix([cosh(φ),sinh(φ),0,0],[sinh(φ),cosh(φ),0,0],[0,0,1,0],[0,0,0,1])$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Transformation law}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:O([],[μ])=M([μ\'],[μ])*I([],[μ\']))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+indices(Eq);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+LT:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Translation}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+O:[0,0,0,0]$
+I:[t\',x\',y\',z\']$
+M:η$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(LT)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ\'])=I)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ])=O)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,{s^\prime}^2=\eta_{{\mu^\prime}{\nu^\prime}}\,
+\Delta\,x^{\mu^\prime}\,\Delta\,x^{\nu^\prime}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(I).η.I);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,s^2=\eta_{\mu\nu}\,\Delta\,x^\mu\,
+\Delta\,x^\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(O).η.O);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Verify}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+is(%th(2)=%);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Rotation}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+O:[0,0,0,0]$
+I:[t\',x\',y\',z\']$
+M:R$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(LT)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ\'])=I)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ])=O)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,{s^\prime}^2=\eta_{{\mu^\prime}{\nu^\prime}}\,
+\Delta\,x^{\mu^\prime}\,\Delta\,x^{\nu^\prime}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(I).η.I);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,s^2=\eta_{\mu\nu}\,\Delta\,x^\mu\,
+\Delta\,x^\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(O).η.O);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Verify}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+is(%th(2)=%);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Boost}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+O:[0,0,0,0]$
+I:[t\',x\',y\',z\']$
+M:Λ$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(LT)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ\'])=I)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(x([],[μ])=O)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,{s^\prime}^2=\eta_{{\mu^\prime}{\nu^\prime}}\,
+\Delta\,x^{\mu^\prime}\,\Delta\,x^{\nu^\prime}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(I).η.I);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Delta\,s^2=\eta_{\mu\nu}\,\Delta\,x^\mu\,
+\Delta\,x^\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+trigsimp(transpose(O).η.O);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Verify}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+is(%=%th(2));
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Velocity}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+linsol:linsolve(O[2]=x,x\');
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+diff(x\',t\'),linsol,trigreduce;
+/* [wxMaxima: input   end   ] */
+
+/* Maxima can't load/batch files which end with a comment! */
+"Created with wxMaxima"$

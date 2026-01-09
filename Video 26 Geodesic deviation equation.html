@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 26 Geodesic deviation equation</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 26 Geodesic deviation equation" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2026-01-09T23:35:15.142714800" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=ldw1iRb35cs&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=26">Video 26 Geodesic deviation equation</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">I want to finish up by deriving the equation of <a class="Internet20link" href="https://en.wikipedia.org/wiki/Geodesic_deviation">Geodesic deviation</a>, I promised you 3 characterizations of curvature, one was the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Covariant_derivative">Covariant derivative</a> commutation relation acting on tensors of higher rank, that's how we defined it in the end, the other one was the failure of <a class="Internet20link" href="https://en.wikipedia.org/wiki/Parallel_transport">Parallel transport</a> around a closed loop that's a nice, vivid way of thinking about it but calculationally a bit annoying and the last one was the failure of Euclid's <a class="Internet20link" href="https://en.wikipedia.org/wiki/Parallel_postulate">Parallel postulate</a> that initially parallel lines will no longer remain parallel if there is non-zero curvature and so there's a nice equation at least of historical interest and also of conceptual interest not usually of practical interest called the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Geodesic_deviation">Geodesic deviation</a> equation.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">We need some formalism and then the calculation to say what's meant by this so let's consider a one parameter family of Geodesics so Geodesic is just something that satisfies the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Geodesic#Affine_geodesics">Geodesic equation</a>, we're going to do affine parameterization always mean that unless otherwise stated so you know there's a 0 on the right hand side of the Geodesic equation not some function times the tangent vector so the picture here is not one curve but a whole family draw them like this but they're maybe spreading out and we for each curve we would give some <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>t</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> but we're going to call it <math><mi>t</mi></math> in this case because we're going to be considering time-like Geodesics, I'm not going to say <math><mi>τ</mi></math> because I'm not going to assume the tangent vector is unit normalized but I am going to assume that it's an affine parameter so each curve is <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>t</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> but then there's a second parameter that describes which curve you're talking about so  <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>t</mi><mi>,</mi><mi>s</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> this labels which curve and <math><mi>t</mi></math> is the affine parameter on a curve. A curve is just a function <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>t</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> of one variable, a family of curves can be given as a function of two variables <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>t</mi><mi>,</mi><mi>s</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and so just to give you a visual orientational draw in a cartoon sense that you know <math><mi>t</mi></math> goes up and <math><mi>s</mi></math> goes to the right but this is just a cartoon and then if you're at some point here we will have two vectors, we will have the tangent vector,  <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> will be our notation for the tangent vector and then the other derivative we will call <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> so this, I'm going to draw horizontally here and that's going to be called <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and they're defined just by the way you would expect so the tangent vector is of course just the parameter derivative like we had before except now I need to write it as a partial derivative and the deviation vector <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> :</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">≝</mo><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac></mrow><mspace width="2em"></mspace><mi>,</mi><mspace width="2em"></mspace><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">≝</mo><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><mi>s</mi></mrow></mfrac></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">These are definitions, I'll put three equals to make that clear is then the other partial derivative so the subtleties in applying the Geodesics deviation equation are always mapping this deviation vector into what your apparatus measures or something which you do have to do a bit carefully but it's an abstract statement. It's quite clear that this thing has something to do with how nearby Geodesic, how far away a nearby Geodesic is, we're going to get an equation for the time evolution of this deviation vector and that's going to be the Geodesic deviation equation, this we already have a name for this is the tangent vector. There's a lot of arbitrariness here so if I doubled <math><mi>s</mi></math> , I could double the length of the deviation vector but I can't double <math><mi>s</mi></math> at every point, the rule is <math><mi>s</mi></math> is constant on each curve so the change in the deviation vector is a unique prediction because, I draw it drew it quite accidentally but now it looks like an advantage to point exactly to this neighboring curve so if you imagine we work where these two curves are very close and talk about the curve where the deviation vector points exactly to it then if we change the value of <math><mi>s</mi></math> on this curve we change the length of deviation vector by a factor of 2 or something but it just changes by a factor of 2 over the whole curve so it's time evolution, we'll have invariant information about how fast that curve is moving away. Is it analogous as to the way we have a gradient of like a point to the next thing? No, not really, first of all gradient should be thought of as a one-form and even when you're in Euclidean space since you have the isomorphism and you think of it as a vector it's pointing normal to the level sets of the function. Here there isn't really a function we're talking about the level sets of we just have a set of four coordinates as a function of two parameters so it's a distinct idea.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">No, only <math><mi>t</mi></math> , so the rule is <math><mi>s</mi></math> is constant on each curve so <math><mi>s</mi></math> is constant on curves, on the Geodesics and for each curve <math><mi>t</mi></math> is an affine parameter. No, I don't think it should be thought of as a world sheet the world sheet would be if we had a physical object that was moving through, it does define a 2D surface in that sense but surface is not the right way of thinking about it because we have a preferred <a class="Internet20link" href="https://en.wikipedia.org/wiki/Foliation">Foliation</a> of the surface namely the Geodesics we're talking about. No, we're going to derive an equation for it because parallel <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> would be constant in the flat space because of the parallel postulate but it won't be in the curved space. No,  <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> means the tangent vector, the length of <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is constant along a curve that's affine parameterization. The length of <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> will not be constant because the Geodesics are deviating and <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is proportional to the deviation, they're going to spread out just like I drew it so let's do the derivation. To start, notice a nice thing about the construction, is because we have these partial derivatives, we have equality of mixed partials so they'll <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>s</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> which according to up here is really the second partial derivative of <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> , mixed partial derivative, that's the same thing as:</p>
+    <p class="Standard"> </p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">Equality of mixed partials→ <math><mrow><mfrac><mrow><mo stretchy="false">∂</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><mi>s</mi></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mrow><mo stretchy="false">∂</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(2)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That'll be a good place to start and then as usual we make things covariant so that we'll end up with a nice covariance equation so let's do that in two steps so the first thing we can realize is that:</p>
+    <p class="Standard"> </p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> (chain rule) <math><mrow><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow></math> , etc.</p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now, did I ask you to prove this? This might look familiar, they would recognize this if I move one of these to the left hand side, everyone recognize this equation? This is the commutator if I made this a minus sign this is the commutator, it's saying the vector fields commute. Let's write it out so the claim is this implies actually that the Covariant derivatives:</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText3">4</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's a claim, there's fancy ways to see this involving commutator but I don't think we've done it so let's just see the things cancel that shouldn't be too hard move this to the right hand side let's let's write out the corrections so this thing with the Covariant derivative would be the partial derivative plus some Christoffel symbol so to go the other way we need to subtract out the Christoffel symbol thing:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">−</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>λ</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>λ</mi></mstyle></msup><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">−</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>λ</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>λ</mi></mstyle></msup><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(5)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Since the Christoffel connection is symmetric on the lower two indices so these are the same term and so we indeed have <a href="#seqrefText3">(4)</a>. Now what we've done is we've taken that equality of mixed partials in this construction and made it into a nice statement that just involves tensors and their relationship. Now again this is all a conceptual equation to demonstrate a conceptual property really so we just make a lot of definitions that seem about right so we have <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">∼</mo><mtext>relative distance</mtext></mrow></math> , it's not physical distance because it's not involving the metric or something so definitely a squiggle <math><mrow><mrow></mrow><mo stretchy="false">∼</mo><mrow></mrow></mrow></math> , well, it's coordinate separation it's not really distance so there's no metric involved, it's arbitrary how you parameterize those world lines by <math><mi>s</mi></math> so it's some notion it's squiggly proportional to as if similar to, I don't know relative distance and let's define <math><msup><mstyle mathvariant="bold-sans-serif"><mi>V</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> to be yet another derivative so that'll be another:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>V</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">≝</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac><mo stretchy="false">∼</mo><mtext>relative velocity</mtext></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(6)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It's really some arbitrary coordinate dependent thing, it's just somehow proportional to relative velocity and then similarly we can define:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">≝</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>V</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>D</mi><mn>2</mn></msup></mstyle><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>t</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">∼</mo><mtext>relative acceleration</mtext></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's what we want to get an equation for. Yes, I mean velocities are frame dependent so we expect the physical effects to be visible in acceleration, I mean forces act on accelerations. I think we can do this as usual we have our calculation for the last 10, 15 minutes so now we compute. This acceleration by definition was I'm just using the indices in my notes I know better than to try to figure it out live so I've swapped <math><mi>ρ</mi></math> and <math><mi>σ</mi></math> apparently:</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(8)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now the next thing we're going to do with this is we're going to use that <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> and <math><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle></math> commute you have it written down in your notes <a href="#seqrefText3">(4)</a> presumably if you're taking notes so this can be replaced by:</p>
+    <p class="Standard"> </p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(9)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This step was that commutator of <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> and <math><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle></math> i.e. <math><mrow><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mrow><mrow><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mi>,</mi><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle></mrow></mrow><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> that we derived previously, we just noted that the commutator can also be written in terms of the Covariant derivative then following my notes it looks like we're going to use the Leibniz rule so we'll have:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(10)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we'll use the commutator again so this one will be:</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msubsup><mstyle mathvariant="bold-sans-serif"><mi>R</mi></mstyle><mrow><mphantom><mi>μ</mi></mphantom><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(11)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now, for the second term we're going to use an equation that hopefully you will soon practice on the homework but I don't think have yet, which is commuting Covariant derivatives, anyone remember how to commute covariant derivatives acting on a tensor from last time? It was a one of the three characterizations of curvature that we give. I know you know this. Remember one of the, in fact, the definition we chose for Riemann tensor was that when you commute the Covariant derivative acting on the tensor, the failure to commute was given by the Riemann sensor contracted with the original tensor itself so we can change this to:</p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mtable><mtr><mtd columnalign="left"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mphantom><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mphantom><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msubsup><mstyle mathvariant="bold-sans-serif"><mi>R</mi></mstyle><mrow><mphantom><mi>μ</mi></mphantom><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mtd></mtr></mtable></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText11">12</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">According to my notes I wrote plus I must have also swapped an index because it should be minus. No, when you add the commutator, if I did more Quantum mechanics I would know you add the commutator so then I need to subtract off whatever I added in by putting the <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>ρ</mi></mstyle></msup></math> in so when I subtract off will be <a href="#seqrefText11">(12)</a>. Very good and then plus the Riemann stuff. I heard someone mumbled something about some canceling stuff, does anyone else see? Does anyone else see any cancellations? Which terms? 1<span style="font-size:58%;vertical-align:super">st</span> and 3<span style="font-size:58%;vertical-align:super">rd</span> are the same, there's a claim because this is <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>σ</mi></mstyle></msup></mrow></math> and this is <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>ρ</mi></mstyle></msup></mrow></math> but hopefully this will be <math><mi>ρ</mi></math> and this will be <math><mi>σ</mi></math> so they are the same and they do have different signs. Now somebody besides those three over there who have been talking a lot see anything interesting about this 2<span style="font-size:58%;vertical-align:super">nd</span> term here? Does it remind you of any equations? The Geodesic equation, that's right, well done so this is the Geodesic equation <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> , is that thing we called:</p>
+    <p class="Standard"> </p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(13)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That is the Geodesic equation, this is Geodesic so by assumption it's affinely parameterized Geodesic so this is zero. That's our lovely equation that says that this relative acceleration <math><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is equal to:</p>
+    <p class="Standard"> </p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">Geodesic deviation equation→ <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>A</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msubsup><mstyle mathvariant="bold-sans-serif"><mi>R</mi></mstyle><mrow><mphantom><mi>μ</mi></mphantom><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ρ</mi></mstyle></msup><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="blue"><mi>σ</mi></mstyle></msup><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(14)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is the Geodesic deviation equation so conceptually it tells you that what is it that determines the local violation of Euclid's parallel postulate, it's exactly this Riemann tensor so remember the setup here was our one parameter family of curves with <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></math> pointing transverse to the curves,  <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> pointing parallel to them and if you want to know how does <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></math> change as you move along these curves, you have to take the tangent vector and dot that into two of the components of the Riemann tensor and you have to take the deviation vector and dot that into one of the components of the Riemann tensor and what you're left with is a one index object because the Riemann sensor had four indices so when you dot twice with <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and once with <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></math> , you get one index left and that tells you the relative acceleration so how fast <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></math> changes with time so it's just a nice statement that curvature is what makes violations of the parallel postulate but I would not recommend using this equation in practice.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">It's very pretty but but it's one of those equations where you've made it look very tensorial by building into your definition of the tensors some arbitrariness, you guys all objected and rightfully so that like what is this <math><msup><mstyle mathvariant="bold-sans-serif"><mi>S</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></math> , I picked them why is that interesting so it's a good equation but not a great equation it cover it covers up a lot going on under the hood and I've been burned by it before I was even burned by it fairly recently reading a part of the book where he invokes this later and gets the right answer but accidentally so maybe we get the gravitational waves I'll get there but anyway that's the Geodesic deviation equation, have a great spring break homework will be due the Wednesday following on.</p>
+    <p class="Standard"> </p>
+  </body>
+</html>

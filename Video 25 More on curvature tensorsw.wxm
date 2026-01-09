@@ -1,0 +1,240 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 16.04.2 ] */
+
+/* [wxMaxima: title   start ]
+Video 25 More on curvature tensors¦
+   [wxMaxima: title   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\hypersetup{pdfauthor={Daniel Volinski},
+            pdftitle={More on curvature tensors},
+            pdfsubject={General Relativity},
+            pdfkeywords={Sam Gralla}}
+
+Based on Sam Gralla Video
+\href{https://www.youtube.com/watch?v=nCYSpqUd134&list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&index=26}
+{Video 25 More on curvature tensors}
+
+Written by Daniel Volinski at \href{mailto:danielvolinski@yahoo.es}{danielvolinski@yahoo.es}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+info:build_info()$info@version;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+reset()$kill(all)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+load(linearalgebra)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('itensor,'version)=false then load(itensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+imetric(g)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+allsym:true$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('ctensor,'version)=false then load(ctensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+derivabbrev:true$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Riemann Normal coordinates}
+
+Note: $ichr2=\Gamma$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:R([ρ,σ,μ,ν],[])=subst([%1=α,%2=λ],rename(g([ρ,λ],[])*icurvature([σ,μ,ν],[λ]))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(igeodesic_coords(%th(2),g))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=α,%2=β,%3=γ],rename(ev(%,ichr2))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ic_convert(%)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(igeodesic_coords(%th(2),g))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(contract(expand(%)))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{The curvature tensor satisfies the cyclic identity:}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(icurvature([σ,μ,ν],[ρ]))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(igeodesic_coords(%,ichr2))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(igeodesic_coords(icurvature([σ,μ,ν],[ρ]),ichr2)+
+      igeodesic_coords(icurvature([ν,σ,μ],[ρ]),ichr2)+
+      igeodesic_coords(icurvature([μ,ν,σ],[ρ]),ichr2))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+canform(%);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Symmetries declarations}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+kill(labels,a)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+expr:contract(expand(a([i1,j1,k1],[])*kdels([i,j,k],[i1,j1,k1])))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(expr)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+decsym(a,3,0,[sym(all)],[])$
+dispsym(a,3,0);
+ishow(canform(expr))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+remsym(a,3,0)$
+decsym(a,3,0,[anti(all)],[])$
+dispsym(a,3,0);
+ishow(canform(expr))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+remsym(a,3,0)$
+decsym(a,3,0,[cyc(all)],[])$
+dispsym(a,3,0);
+ishow(canform(expr))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Number of independent components}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+D:4$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+D^4;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+(1/12)*D²*(D²-1);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{The curvature tensor satisfies the cyclic identity:}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+icurvature([σ,μ,ν],[ρ])+icurvature([ν,σ,μ],[ρ])+icurvature([μ,ν,σ],[ρ])$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=λ],rename(%)))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+canform(%);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{And the Bianchi identity}:
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+canform(covdiff(icurvature([μ,m,ν],[ρ]),σ)+
+        covdiff(icurvature([μ,σ,m],[ρ]),ν)+
+        covdiff(icurvature([μ,ν,σ],[ρ]),m));
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+canform(g([τ,α])*covdiff(icurvature([β,μ,ν],[α]),σ)+
+        g([τ,α])*covdiff(icurvature([β,σ,μ],[α]),ν)+
+        g([τ,α])*covdiff(icurvature([β,ν,σ],[α]),μ));
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Symmetries}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+decsym(g,2,0,[sym(all)],[])$
+dispsym(g,2,0);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+decsym(g,0,2,[],[sym(all)])$
+dispsym(g,0,2);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+dispsym(icurvature,3,1);
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+dispsym(ichr2,2,1);
+/* [wxMaxima: input   end   ] */
+
+/* Maxima can't load/batch files which end with a comment! */
+"Created with wxMaxima"$

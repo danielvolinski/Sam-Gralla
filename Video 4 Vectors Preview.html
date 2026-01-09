@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 4 Vectors Preview</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 4 Vectors Preview" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-11-13T08:49:22.603464000" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=ti3bdOqQ27A&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=4">Video 4 Vectors Preview</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">Our task for today is to talk about vectors and tensors, we'll definitely go through vectors and get through some of tensors and maybe finish them up by next time and the way we do it in this class is you can do everything in flat space-time as if inertial frames are the only frames in the Universe which is like doing vector calculus and ordinary three-dimensional space as if Cartesian coordinates are only the coordinates the only coordinates you're ever allowed to use we do everything in that setup and then we're going to move on to general coordinate systems in a curve space-time and I'll emphasize which things survive from our flat space treatment and which concepts we just have to discard. To get started let's think about just plain geometry vectors. If we're doing plane geometry and in a Universe where we're only allowed to do Cartesian coordinates then we do have this notion of a position vector so this is sometimes called <a class="Internet20link" href="https://en.wikipedia.org/wiki/Position_(geometry)">Position vector</a> and what is the position vector well this is a point <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> and this is some position vector usually denoted something like <math><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover></math> with a vector and we write:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">=</mo><mi>x</mi></mrow><mrow><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">+</mo><mi>y</mi></mrow><mrow><mover accent="true"><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">=</mo><mi>x</mi></mrow><mrow><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>x</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub><mo stretchy="false">+</mo><mi>y</mi></mrow><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>y</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is all standard stuff for you. Now I'm going to change the notation a little bit just to be consistent with what we're going to do instead of <math><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover></math> and <math><mover accent="true"><mi>y</mi><mo stretchy="false">^</mo></mover></math> . Don't worry about the meaning of that notation for now these are just the things you're used to these are <math><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover></math> and <math><mover accent="true"><mi>y</mi><mo stretchy="false">^</mo></mover></math> and so the way to view this equation is that <math><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>x</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></math>  and <math><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>y</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></math> , let's call it <math><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></math> , live in an abstract vector space so if you remember linear algebra you know some axioms of vector space is a thing with some vectors that you can add together take linear combinations there's a zero element things are closed under addition and scalar multiplication and so forth so we think of these as just living in some abstract vector space and of course <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> are coordinates on the plane and this very innocent looking equation that you learn on like day zero of high school Physics, I guess I don't know maybe day 50 or whatever it is but it's very basic stuff, this innocent little equation is enacting an <a class="Internet20link" href="https://en.wikipedia.org/wiki/Isomorphism">Isomorphism</a>, a one-to-one correspondence between these two things, coordinates on the plane and the vector space, let's call the vector space <math><mstyle mathvariant="sans-serif"><mi>V</mi></mstyle></math> </p>
+    <p class="Standard"> </p>
+    <p class="Standard">The position vector is formally speaking a special thing you could do in a flat plane because the coordinates in a flat plane naturally have the structure of a vector space if you're in Cartesian coordinates so this construction only works in Cartesian coordinates if you had Polar coordinates <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mi>r</mi><mi>,</mi><mi>φ</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> you would certainly never try to write an equation like position vectors <math><mrow><mi>r</mi><mrow><mover accent="true"><mi>r</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">+</mo><mi>φ</mi></mrow><mover accent="true"><mi>φ</mi><mo stretchy="false">^</mo></mover></mrow></math> , that's not the way it works, you may remember from Vector Calculus and Curvilinear coordinates but we'll get</p>
+    <p class="Standard">into that later when we do curve space-time so I just want to emphasize that this is a flat space construction like this plane and it will not survive in curved space.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now I'm going to do a curve just a cartoon to see where we're going of a curved space and I'm going to think about a sphere so the surface of a sphere so <math><msup><mi>S</mi><mn>2</mn></msup></math> , the surface of sphere and now we just don't have a position vector like to give an extreme example suppose I took two antipodal points like this one and this one on the other side. I'm not going to make it the North and the South Pole because then you'll get confused with coordinate intuition and so forth so just two antipodal points on the sphere, what would the position vector from one to the other be? It can't like point through the middle of the sphere, that's not part of the space we're on the surface of the sphere so you could imagine trying to get it to like point along the surface of the spirit or towards the other point but like there's a whole family of directions towards the other point if you're in typical right you go if you imagine you're on the North Pole you go to the South Pole by any longitude line so like those would all be perfectly good candidates for some notion of position vectors stretching from one point to another so in general in a curved space there's just no notion of a position vector so no position vector, period, it's just not a thing that's at all useful, you want to talk about two points fine there's no Isomorphism between points on them on the manifold and manifold just being the surface of the sphere and a vector space so I want to kill the position vector right away, this is one of those things you have to unlearn before you learn GR.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Why can't I go through the center of the sphere? The center of the sphere is not in the space we're on the surface of the sphere, it's a two-dimensional space like we're confined to the surface of the Earth and we're interested in introducing some position vector, you could pick the North Pole as a reference but then what would the position vector to the South Pole be suppose I'm at the North Pole the South pulls all the way down through the Earth now tell me which way to draw my arrow to the South Pole you'd have to go around the whole Earth but which direction, it can go any direction so it's just an extreme example of why this breaks down but in fact it breaks down whenever there's any curvature at all in the space-time if it's not exactly globally flat space-time you don't have this correspondence between position vectors and abstract vectors.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">It's good to object now because like I guarantee you some of you at some point are going to be like doing something wrong I'm going to say no there's no position vector. I can imagine the distance is there like still a notion of direction? Yes that's a great segue, absolutely, we need vectors that represent directions like the vector in this room that represents to Peter, that's clearly a good object to be useful to use even though we are on the surface of the sphere by the way, it's the Earth so absolutely so those little local vectors are what are going to survive in curve space-time and we're going to put a little different vector space at every point in the space-time and I can draw that so at some point P we're going to have our own little tangent space and it's going to be <math><msub><mstyle mathvariant="sans-serif"><mi>V</mi></mstyle><mi>P</mi></msub></math> , tangent space at P and it's not a plane that actually extends off the sphere in three-dimensional space, we just draw it that way, it's just a there's a vector space at each point <math><msub><mstyle mathvariant="sans-serif"><mi>V</mi></mstyle><mi>P</mi></msub></math> and we're going to introduce vectors, we're going to talk about how they represent infinitesimal displacements on the manifold and you've actually already been doing that over here in flat space-time, you've been calling them velocity vectors. The other thing we have is velocity vectors so the idea with a velocity vector is you take a position vector <math><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover></math> which is some function … now usually you think it was a function of time if it's velocity we'll keep it this time and what you do is you take the time derivative and though you didn't pay the big bucks to take graduate General Relativity for me to tell you that velocity is the time derivative of position but there's something very important going on here when we go to curve space-time or curved space.</p>
+    <p class="Standard"> </p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>t</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo stretchy="false">=</mo><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText1">2</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This thing is a perfectly good vector because <math><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover></math> , the position vector was a perfectly good vector that's how you think about it in a flat space but in the curved space as we'll see <math><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover></math> won't be a good vector just like it wasn't in a Curvilinear coordinate system but <math><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></math> will be so this is the thing that somehow survives this equation <a href="#seqrefText1">(2)</a> survives in a curved space even though <math><mrow><mover accent="true"><mi>r</mi><mo stretchy="false">⃗</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>t</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> is no longer a vector. Maybe I should say survives in the curved space as:</p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>v</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We don't think of these coordinates, these are no longer considered vectors, these are just coordinates but <math><msup><mi>v</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></math> is still a good vector so that's a preview, I'm going to define all of this in curved space later maybe next week but this week we're going to go back to flat space as if Cartesian coordinates are the only coordinates in the world so that we can always use this Isomorphism and it's just going to be flat space-time where Lorenz frames are the only frames, only coordinates in the world so we can use this Isomorphism.</p>
+    <p class="Standard"> </p>
+    <p class="Standard"> </p>
+  </body>
+</html>

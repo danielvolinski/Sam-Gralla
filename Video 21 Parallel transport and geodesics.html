@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 21 Parallel transport and geodesics</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 21 Parallel transport and geodesics" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-12-28T17:19:38.486276300" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      .frameGraphics {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;background-color:transparent;font-size:16.0px}
+      .frameGraphics p {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=eib4q9IPB_k&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=21">Video 21 Parallel transport and Geodesics</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we are going to move on to eventually get to <a class="Internet20link" href="https://en.wikipedia.org/wiki/Geodesics_in_general_relativity">Geodesics</a> but the first thing we need to talk about is <a class="Internet20link" href="https://en.wikipedia.org/wiki/Parallel_transport">Parallel transport</a>. In a flat space, here's our flat space and we have some curve on that flat space and you could imagine starting with a vector at some point on the curve and walking along the curve like someone's telling you to hold this delicate thing and it needs to always point in the same direction and you would know how to do that you would just keep it going up there's not really any ambiguity so this is what we mean by Parallel transport of the vector, you just keep it going in the same direction. Now when I say those words, I've used the fact that in a flat space-like we emphasized at the very beginning of the course and again when we define vectors in a flat space you have an isomorphism, a natural way of identifying points in the space itself with the tangent space of the point so you can view all the tangent spaces as the same you can identify different tangent spaces there's one notion of vectors pointing in a given direction irrespective of way of where they are on the plane and so because of that you can do this in flat space-time, the rule is you just keep the components the same, the components of the vector the same as long as you're in Cartesian coordinates or more generally in the Lorentz frame and so you can do that and no one ever really thinks of that as remarkable or anything but it's a very special property of a flat space in a curved space we don't have a way of identifying vector fields at one tangent space with vector fields at another tangent space. It's a similar statement to we don't have displacement vectors pointing from one point on the manifold to the other but we still ought to have some notion of Parallel transport because after all curve space is locally flat and if I told you to walk carefully over out the door or something while pointing your pencil in one direction and keeping in the same direction you'd be able to do that even though we're on a curved manifold here the surface of the Earth so there has to be some way of characterizing Parallel transport on a curved manifold such that it'll agree exactly with what we would have meant in the approximation that we're on a flat space here but we'll continue to give predictions over regions where the curvature is non-negligible for example if I ask you to hold your pen in one direction while walking halfway across the US then you would have to think about curve space Parallel transport.</p>
+    <p class="Standard"> </p>
+    <p class="Standard"><img alt="Image1" class="frameGraphics" id="Image1graphic" src="Video 21 Parallel transport and geodesics-img/Video 21 Parallel transport and geodesics-img001.svg" style="margin-left:0;margin-right:9.6px;margin-top:0;margin-bottom:9.6px;border:1.0px solid #000000;padding:1.9296px;width:202.79358px;height:224.71999px;float:left" />Well the components are the direction just the <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> components that has the magnitude and direction in it. We need to figure out how this is going to work in curve space-time and before we make it precise a good example to think about is the sphere because you can see on the sphere that things may not be so simple and there may be some interesting phenomena associated with Parallel transport so for example suppose we make a triangle with three right angles, say that again, the triangle with three right angles that's the kind of thing you could do on the sphere and so we're gonna maybe draw that in red here so we go from the North pole down to the equator along some longitude line then we go along the Equator for exactly <math><mrow><mi>π</mi><mo stretchy="false">/</mo><mn>2</mn></mrow></math> and then we go back up along the next longitude line to the top. There's our triangle in a sense with three right angles. I called a triangle because all of these curves are great circles, they cut the sphere in half and as we'll see those are the straightest possible curves in the sense we'll define the Geodesics but for now just imagine I drew this path and I carried a vector around it so we can imagine starting with the vector pointing North here and as we keep it pointing North it will end up this way so far so good. Now as we keep it pointing tangent to this line as we walk so it's going out like that and then we keep it as we go like that and you can see that at the end of the day we come back to a different vector so we went around this loop, we parallel transported it and we got a different vector from the one we started with after parallel transport around a closed loop and in fact one way of defining the curvature of a space is exactly this little experiment with closed loops. If you just imagine doing a small closed loop near a point the extent to which your parallel transported vector does not return to the original vector at second order in the displacement around the loop like the commutator problem you did characterizes the curvature of the space but for now this is just the motivating cartoon to keep in mind for why Parallel transport might be an interesting thing to think about for curved spaces.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">It looks like it rotated on the screen but I claim if you did this on the surface of the Earth it would Parallel transported that, this is what you would do. You're keeping it the same direction in the room, you never points off the sphere, you're not using 3D space, you're just holding it like this and walking so there's no rule that says if you keep doing that and come back to the original place that the vector will be in the same direction. Is it because we're in the flat space? Well, it's tangent to this sphere, you agree with that? Yes. Do you even need to describe the orientation perspective with respect to the sphere overall, can I say it's starting to point North as you go off that second leg it's pointing North and then when you move on to the third leg suddenly you're pointing West? Can you talk about it with respect to the overall sphere? We can use cardinal directions and the point is if you start going North and you walk around the big triangle just holding it parallel to itself you'll end up West. There's no transition at the North pole. Do you mean the cardinal direction flips? Well that's because the cardinal directions are singular at this point and that's related to the fact that … maybe I shouldn't have picked the point where our usual coordinate system is singular to illustrate this but that's a pure coordinate effect, understood.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Let's figure out what the math of this might be and this is the first of many times we will use the trick of writing things using our flat space derivative which was just the partial derivative in Cartesian coordinates and then making it covariant by replacing that with a Covariant derivative so remember in flat space-time we just kept the components constant so we keep the components of some vector <math><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> constant that was the rule as long as they're Cartesian coordinates so how can we write that a little more nicely and here's our curve here's our vector our curves are always some <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and to keep this constant along the curve means:</p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow><mi>→</mi><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText0">1</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's our flat space-time law and now we're just going to write this in a notation that's already to send our partials to our covariance so we're going to remember that this <math><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> this <a href="#seqrefText0">(1)</a> is just the tangent vector contracted with the partial vector:</p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText1">2</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Because:</p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText2">3</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">In this form down here <a href="#seqrefText2">(3)</a> then <a href="#seqrefText1">(2)</a> is just the chain rule. This equation <a href="#seqrefText0">(1)</a> can actually be written, I need a different index <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> . Now that's nice because now we have this partial derivative which we know how to promote we argue that the thing that reduces to the partial derivative in flat space but plays nicely in curve space or in flat space with Curvilinear coordinates is the Covariant derivative so we just do that so promote partial to Covariant derivative and then what's the law, well we get:</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(4)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Another way of writing this which is a little nicer is to define:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow><mspace width="0.5em"></mspace><mtext>where</mtext><mspace width="0.5em"></mspace><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">≝</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText4">5</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This then is just what we needed here so the tangent vector contracted with the covariant vector. This is any trajectory, we're parallel transporting this vector along any curve. What I meant to write here was, just plug back <a href="#seqrefText2">(3)</a> so it doesn't look so obscure and the reason it's nice to think about this as an operator this makes you realize that it's just a derivative operator along the curve even though I've written it in terms of this Covariant derivative operator which could act in any space-time direction, it's being contracted with the tangent vector to the curve and so it really only acts in the direction along the</p>
+    <p class="Standard">curve. What we've done then is we promote the partial derivative to the Covariant derivative which is the same thing here this is:</p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mi>→</mi><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText5">6</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is going to be our equation of Parallel transport <a href="#seqrefText4">(5)</a>, this will be what we mean when we say you've parallel transported <math><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> along this curve <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and that corresponds to the instruction that you keep your pen pointed in the same direction as you walk more generally any tensor with any number of indices let's just say this one <math><msubsup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mphantom><mrow><mi>α</mi><mi>β</mi></mrow></mphantom><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msubsup></math> is Parallel transported if:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msubsup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mphantom><mrow><mi>α</mi><mi>β</mi></mrow></mphantom><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msubsup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Somehow the vector is the most interesting case, another example of a Parallel transported vector in space-time is the direction that a gyroscope points so you're out in space and you have a floating gyroscope, it's going to keep a fixed orientation in space that's the whole idea of a gyroscope, you use these to figure out which which way your spacecraft is pointing because the gyroscope is a fixed reference well that's something that shouldn't change its direction as you move through space-time so the gyroscope, the vector which is a space-like vector representing that gyroscope is going to be Parallel transported along your world line. Some years ago <a class="Internet20link" href="https://en.wikipedia.org/wiki/Gravity_Probe_B">Gravity Probe B</a> finally measured the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Lense–Thirring_precession">Lense–Thirring precession</a> which is the idea that if your gyroscope is Parallel transported according to the gravitational field, the metric it feels that, which is different from what you would expect if you didn't have any gravity and so that's described as an anomalous procession of a gyroscope and that was measured, the procession of a gyroscope relative to how it would behave if there weren't any gravity. When? There was a mission called Gravity Probe B that is not a great example of a mission but it did eventually do the measurement it was supposed to do thanks to some last minute funding from some Saudi prince or something, it was very strange story, I mean, it was a debacle of a mission but it did make the measurement in the end. Well, locally it will at every point as you walk around you'll believe you were holding in the same direction but if you marked a line, a red line on the floor here for the direction you held it initially then you walked around the big loop on this sphere, just keeping it in the same direction you'd come back here you'd find out you weren't pointing along that red line and you would think did I screw up? No, you were just on a curved space. That's a signature of curvature we're going to get an equation that shows you that today, we just changed the partial derivatives to Covariant derivatives we should also have the connection term type. It's in there but I'm not going to write it because that's for calculations, this is for understanding the Physics in a nice language. If you expanded out this equation of Parallel transport maybe that's worth doing to show you how that works so in some coordinates to do some calculation we could write:</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>α</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mi>v</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(8)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This thing equals zero, is a definite equation that you could solve, it's just just got normal derivatives of coordinate components usual derivatives of coordinate components. It's so much better when you guys catch my mistakes, when I make these videos at home because I didn't like the way it was in class like a 20 minute video takes me two hours because I watch it and I'm like I wrote <math><mi>μ</mi></math> not <math><mi>ν</mi></math> so then I redo it. One nice observation about Parallel transport is it preserves inner products so the idea is we have a curve here and now we have two vectors on it so say the red one is that way and the green one is that way locally on some curved space now it could be that the space is curved so there's significant Parallel transport so that by the time you get over here the red one has moved a little bit according to our coordinates but then the point is the green one is going to move too and they're going to just preserve the angle between them and I'll show you that mathematically and as a consequence it also preserves length that's the inner product of a vector with itself so let's see this mathematically, let's say the red one is<span style="text-decoration:underline"> <math><mi>v</mi></math> </span>the green one is <math><mi>w</mi></math> . What we want to compute then is:</p>
+    <p class="Standard"> </p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msup><mi>w</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText8">9</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is the inner product between<span style="text-decoration:underline"> <math><mi>v</mi></math> </span><span style="text-decoration:none">and</span> <math><mi>w</mi></math> so we expect this to be zero that'll be the statement that the inner product is preserved along this curve parameterized by <math><mi>λ</mi></math> . Now you could use the Leibniz rule, absolutely, that's what I'm about to say, it should be <math><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle></math> because we're just talking about how this number moves along the curve, changes along the curve but because it's a scalar we are freely allowed to replace, remember partial derivatives and Covariant derivatives agree on scalars <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>ν</mi></mstyle></msub><mrow><mi mathvariant="normal">f</mi><mo stretchy="false">=</mo><msub><mo stretchy="false">∇</mo><mstyle mathcolor="red"><mi>ν</mi></mstyle></msub></mrow><mi mathvariant="normal">f</mi></mrow></math> <a href="#seqrefText5">(6)</a> so the same thing is true:</p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mi mathvariant="normal">f</mi><mo stretchy="false">=</mo><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mi mathvariant="normal">f</mi></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(10)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Let's do that as our very first step in <a href="#seqrefText8">(9)</a>:</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msup><mi>w</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>w</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><msup><mi>w</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><msup><mi>w</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText10">11</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Then, again, we have just the same Leibniz rule from the fact that the Covariant derivative was defined to satisfy the Leibniz rule this <math><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle></math> which is just remind you the Covariant derivative contracted with the tangent vector will satisfy the Leibniz rule and so we can just break this up into three terms and now what do we do? Well by the assumption of Parallel transport so this red one is parallel so <math><mrow><mrow><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><msup><mi>v</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> by assumption that <math><mi>v</mi></math> is parallel transported, that's the definition of Parallel transport,  <math><mrow><mrow><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><msup><mi>w</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> is similarly zero by assumption that <math><mi>w</mi></math> is Parallel transported and then what about this last term? What should we do with that? Well careful with the language you're absolutely right but don't say the metric is a constant say the Covariant derivative of the metric is zero because it could be in a space where the metric changes all over the place but because we find the Covariant derivative to satisfy:</p>
+    <p class="Standard"> </p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">Metric compatibility→ <math><mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">=</mo><mn>0</mn></mrow><mspace width="0.5em"></mspace><mi>→</mi><mspace width="0.5em"></mspace><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(12)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Getting back to Evan's question, it's absolutely not true that <math><mrow><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow></msub></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> , the metric could definitely be changing so the first thing we needed to do at the beginning of the calculation was flip <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> to <math><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> which we're allowed to do because it's acting on scalars. If we had left it as <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> we could have used the Leibniz rule and expanded everything out and then we would have had to dive into a mess of Christoffel symbols to see that everything actually vanishes so the Covariant derivative notation is much more convenient when you're doing general manipulations so indeed <a href="#seqrefText10">(11)</a> is zero by metric compatibility. That proves the assertion that Parallel transport preserves inner products. Well, on a scalar then we can freely interchange them. Above we took one equation holding in flat space and Cartesian coordinates and we promoted it to an equation that holds in curved space by replacing one with the other. You can't go back, you can't take a curved space and replace the Covariant derivative with a partial derivative, that would totally depend on what coordinate system you chose so it's not giving you anything interesting. It's a definition if you like, it's motivating the definition of Parallel transport in curve space-time. Just to have it written down someone asked this but in particular Parallel transport preserves length:</p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>v</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msup><mi>v</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(13)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It's just the special case where <math><mrow><mi>v</mi><mo stretchy="false">=</mo><mi>w</mi></mrow></math> . Now I'm ready to tell you about an absolutely key concept in the theory of General relativity which is a Geodesic curve and a Geodesic curve can be defined in a few different ways and I think the most natural one is with Parallel transport so I used the example of holding your pen and walking around on the curved surface keeping your pen straight another thing I could ask you to do is to walk around on a curved surface in a straight line and I'm not going to tell you what I mean by a straight line, I'm just going to say just walk straight for a long time such that you're definitely probing the curvature of the Earth but you're just walking straight now it turns out humans are really bad at this if you ask humans to walk straight they end up going in circles it's hilarious but you could imagine just driving a car with a fixed axle, you just go straight press the gas and just go and that'll give you a notion of a “straightest possible curve” which is the one where you “just go straight (locally)” and another way of saying this someone might say well what do you mean by that? Well it's like just go in the direction you're pointing, don't rotate, “just follow your nose” don't rotate just keep going in the straight line.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">These are all various motivations for the definition we're going to give and what direction, what vector represents the direction your nose is pointing when you're walking? Tangent! If you're looking straight ahead that's right it's the tangent to the curve so it really means “just keep going along your tangent” so whatever direction you're pointing in that's your tangent vector just keep going in that same direction. What does that mean to keep going in the same direction? We just talked a bunch about keeping a vector field in the same direction so to keep going along your tangent vector well the direction you're going is your tangent vector so to keep that direction you're going the same as your old direction your old tangent vector you have to keep your tangent vector the same you have to Parallel transport your own tangent vector so there is actually very little logical leap from one of these statements to the other but this is the idea and we've now actually arrived at a mathematical definition because we know what the tangent vector is, its components are <a href="#seqrefText2">(3)</a> for your curve<span style="text-decoration:underline"> <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> </span><span style="text-decoration:none">. W</span>e spent a lot of time making that precise and arguing that this is the right thing and we know what Parallel transport means. It's no over here it's <math><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle></math> , these are not tensors these are just coordinate functions defining the tangent vector in terms of components, in terms of a coordinatization of the curve but over here we have <math><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle></math> Parallel transport something:</p>
+    <p class="Standard"> </p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText13">14</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now it's going to be <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> and that is the Geodesic equation. Now there's one point about this, that is sometimes a matter of definition but what you could do is also re-scale your tangent vector, make your nose longer if you like in this analogy, the notion of a direction doesn't care about the length so more generally it's clear that you'll get the same curve if you instead just demand:</p>
+    <p class="Standard"> </p>
+    <table id="Table15table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">∝</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText14">15</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This has a name, “non-affine parameter”, there might be a problem on the homework or it might not be depending on … I don't know if I'll have you explore this or not, it won't play a main role in class but you'd get the same curve, this equation defines the same curve with a different parameter representing it so it's basically like you're going on the same path but your speed is changing, your speed relative to your parameter but in relativity the parameter is really going to not be a physical thing I mean sometimes we'll choose it to be proper time but in general it's arbitrary and so there's no physical speed associated with parameter derivatives so this red thing here also captures the idea of just keep going in the same direction it's just in this last step here we went to full Parallel transport as opposed to just preserve the direction but allow the length to be arbitrary so this version here <a href="#seqrefText13">(14)</a>, if you like, is the affinely parameterized Geodesic equation and this one <a href="#seqrefText14">(15)</a> is worth writing out in coordinates this is an equation you have to solve if you want to do Physics in General relativity so freely falling bodies are going to follow time-like Geodesics and light rays are going to follow null Geodesics, it's a very important equation so let's write it in a few different forms you could also expand out the <math><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> so you could write it as:</p>
+    <table id="Table16table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∇</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow><mspace width="0.5em"></mspace><mi>→</mi><mspace width="0.5em"></mspace><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>α</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText15">16</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's the same equation, it's just the definition of <math><mrow><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> or you could write it out again in coordinates so let's do the calculation over here in green so we're going to write <a href="#seqrefText15">(16)</a>. Now I've just expanded the Covariant derivative and then the nice way of writing this is to remember that the tangent vector does have a nice formula in terms of coordinate components <a href="#seqrefText2">(3)</a> and so we can write <a href="#seqrefText15">(16)</a> as:</p>
+    <p class="Standard"> </p>
+    <table id="Table17table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>ν</mi></mstyle><mstyle mathcolor="blue"><mi>α</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText16">17</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we notice that the 1<span style="font-size:58%;vertical-align:super">st</span> term is finally just the ordinary <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> by the chain rule. This <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> I forgot to expand so I'll just point out that it is <a href="#seqrefText2">(3)</a> and so we have an ordinary <math><mi>λ</mi></math> derivative of an ordinary <math><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> which is just:</p>
+    <table id="Table18table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>λ</mi><mn>2</mn></msup></mrow></mfrac></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(18)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The third and most explicit form of the equation here, I've written out in green <a href="#seqrefText16">(17)</a> it's two terms, the 1<span style="font-size:58%;vertical-align:super">st</span> term is just the 2<span style="font-size:58%;vertical-align:super">nd</span> derivative, then this Christoffel symbol term and I'm going to relabel the indices:</p>
+    <p class="Standard"> </p>
+    <table id="Table19table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center">Geodesic equation→ <math><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>λ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText18">19</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Those are three forms of the affinely parameterized Geodesic equation that you may find useful in different circumstances. I'm not sure where the name comes from I mean this equation, the black one <a href="#seqrefText18">(19)</a>, not the red one. The red one <a href="#seqrefText14">(15)</a> is a non-affine parameter, it's a different equation for the same curve, the curve is the collection of points as a function of <math><mi>λ</mi></math> , the tangent vector along a curve can have any length, you can change the length of your tangent vector by changing your parameter because the tangent vector is defined as <a href="#seqrefText2">(3)</a> and so the black one assumes that the tangent vector's length is fixed along the curve so it's a very specific choice of tangent vector and we call the associated parameter an affine parameter. In the red one the tangent vector is not Parallel transported but still if you solve that equation you will still get the same Geodesic curve. If I give this homework problem, the homework problem I will give is to start with a red equation and show that you can always find a new parameter such as the black equation is satisfied, that's one way to see directly that they're the same equation or that they define the same curve. To me when I learned all this, the re-parameterization stuff was very obscure which is why in the first week of the course I asked you guys to actually re-parameterize a curve. I don't know if you remember doing that the accelerating one so if this looks mysterious go look over your homework from the first week and should start to look a little more clear.</p>
+    <p class="Standard"> </p>
+    <p class="Standard"> </p>
+  </body>
+</html>

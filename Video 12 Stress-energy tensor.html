@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 12 Stress-energy tensor</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 12 Stress-energy tensor" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-12-07T19:50:34.852780000" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      .frameGraphics {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;background-color:transparent;font-size:16.0px}
+      .frameGraphics p {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=c_zuOeO6CMs&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=12">Video 12 Stress-energy tensor (continuous matter)</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we need to talk about continuous matter so continuous matter could mean a fluid or a stylus pencil or a gas or an electromagnetic field it doesn't have to be any particular version of continuous matter I just mean something that's going to be described by densities as opposed to a finite amount of mass at a point or something like that and at a classical level continuous matter is really more fundamental, you run into problems trying to take point particles completely seriously at a classical level you run into issues like what is the force of a point particle on itself? Well the point particles field is infinite at its own position, how do you make sense of that? You can but only by going back and appealing to continuous matter so continuous matter is really more fundamental from the point of view of classical physics which is all we're really going to do in this class.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now to get into how we represent continuous matter and focusing on energy and momentum, I'm going to remind you of something you showed on the homework which is that charge current conservation:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>J</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow><mspace width="0.5em"></mspace><mtext>where</mtext><mspace width="0.5em"></mspace><mrow><msup><mi>J</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><mi>,</mi><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It follows for Maxwell's equations. Now why did I call this charge current conservation? Well if we write this out recalling that the four current vector is composed of the charge density <math><mi>ρ</mi></math> and the current density <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> then what is this? Well this equation is:</p>
+    <p class="Standard"> </p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mn>0</mn></msub><mrow><msup><mi>J</mi><mn>0</mn></msup><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>i</mi></mstyle></msub></mrow><mrow><msup><mi>J</mi><mstyle mathcolor="blue"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(2)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Otherwise known as:</p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mo stretchy="false">∂</mo><mi>ρ</mi></mrow><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac><mo stretchy="false">+</mo><mrow><mo stretchy="false">∇</mo><mo stretchy="false">⋅</mo><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText2">3</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This equation you would have seen in Electromagnetism class in this notation this is the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Continuity_equation">Continuity equation</a> but this is the equation that expresses the fact that charge current is conserved and you really do need this equation because conservation of charge current is a local statement, it's not that I can conjure up a positive charge right here as long as someone else conjures up a negative charge in the Andromeda galaxy, that's not how it works that would violate charge conservation, charge conservation is local, it says that if suddenly there's net positive charge in my hands it must have come in through my hands or negative charge must have flowed out something like that which is a much stronger statement than nearly global charge conservation, global again would be as if I got a charge in my hands and way off on the moon a negative charge appeared out of nowhere. This is the equation <a href="#seqrefText2">(3)</a> that expresses local charge conservation and let's review why that is. I think the simplest way to think about it is to actually think about drawing a surface like my hands. We imagine some volume <math><mi>V</mi></math> bounded by some surface <math><mi>S</mi></math> so <math><mi>V</mi></math> is the interior and we take our equation and we integrate it over the volume:</p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><munder><mo stretchy="false">∫</mo><mi>V</mi></munder><mfrac><mrow><mo stretchy="false">∂</mo><mi>ρ</mi></mrow><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac></mrow><mspace width="0.5em"></mspace><mrow><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>3</mn></msup></mstyle><mi>x</mi></mrow><mo stretchy="false">+</mo><mrow><mrow><munder><mo stretchy="false">∫</mo><mi>V</mi></munder><mo stretchy="false">∇</mo></mrow><mo stretchy="false">⋅</mo><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mspace width="0.5em"></mspace><mrow><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>3</mn></msup></mstyle><mi>x</mi></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(4)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">For simplicity we'll keep the volume stationary so we can pull the time derivative out and now we've integrated over the three spatial coordinates so I can write that as an ordinary time derivative and what can I do with this 2<span style="font-size:58%;vertical-align:super">nd</span> term? Well, I can use the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Divergence_theorem">Divergence theorem</a>:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac><mrow><munder><mo stretchy="false">∫</mo><mi>V</mi></munder><mi>ρ</mi></mrow><mspace width="0.5em"></mspace><mrow><mrow><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>3</mn></msup></mstyle><mi>x</mi></mrow><mo stretchy="false">+</mo><mrow><mrow><munder><mo stretchy="false">∫</mo><mi>S</mi></munder><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></mrow><mo stretchy="false">⋅</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mover accent="true"><mi>a</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(5)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This says then, if you like, that the charge enclosed <math><msub><mi>Q</mi><mtext>enc</mtext></msub></math> is equal to the charge leaving the boundary:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mfrac><mrow><msub><mi>Q</mi><mtext>enc</mtext></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mtable><mtr><mtd><mtext>Charge flowing out</mtext></mtd></mtr><mtr><mtd><mtext>per unit time</mtext></mtd></mtr></mtable></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(6)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's the strong statement that if charge ever changes inside my hands I have to be able to account for it as charge moving through the surface of my hands per unit time and that's really the interpretation of the current density <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> . What the current density <math><mover accent="true"><mi>J</mi><mo stretchy="false">⃗</mo></mover></math> tells you is how much current, namely charge per unit time would be flowing so for example <math><msup><mi>J</mi><mi>x</mi></msup></math> , the <math><mi>x</mi></math> component is as if you drew a surface like this where this is <math><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover></math> and you ask how much charge is flowing through this surface per unit time so if you like <math><msup><mi>J</mi><mi>x</mi></msup></math>  times the area equals the current through this surface so that's what we mean by charge density:</p>
+    <p class="Standard"> </p>
+    <table id="Table28table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mi>J</mi><mi>x</mi></msup><mo stretchy="false">⋅</mo><mtext>Area</mtext></mrow><mo stretchy="false">=</mo><mtext>Current thru surface</mtext></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We're going to take this framework and we're going to try to apply it to energy and momentum, those are also conserved quantities energy has the same property it's not like I can magically heat up the area in between my hands as long as something gets colder on Andromeda like that's not the way it works, if energy inside here is going to change it has to flow in and so how would we represent that? Well, we would want to consider some four-vector in the same way that would give us a theorem that would say the change in energy is in some region is equal to the flux through the boundary so you could imagine trying to invent something like that where it would be <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>e</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> where <math><msup><mi>e</mi><mn>0</mn></msup></math> would be the energy density analogously to <math><msup><mi>J</mi><mn>0</mn></msup></math> being the charge density and the spatial components would be some energy current and you can do this but it's missing something which is the frame dependence of energy so one person's energy is someone else mix of energy and momentum, that's a major lesson of Relativity and so this is almost what we need. We need a law that's going to encode all of the energy and momentum conservation together in one tensorial equation and the claim which none of the GR books derive and with good reason because it's quite tricky and fundamentally eventually we're going to go in the reverse order and use gravity to define this thing. The claim is that in pretty much every circumstance anyone has ever come up with energy and momentum conservation are encoded in an equation like this:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText6">8</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> is called the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Stress–energy_tensor">Stress-energy momentum tensor</a> because it's going to have all those things in it, now usually we shorten it and we just say Stress-energy tensor or Stress tensor and I'll probably say all of those things, I'll probably never say Stress-energy momentum tensor after today but the claim is this encodes all of the conservation laws and in particular <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> is going to be <a class="Internet20link" href="https://en.wikipedia.org/wiki/Conservation_of_energy">Conservation of energy</a> so the zero component, in some Lorenz frame and then we regard the other four as a four-vector and you can get the same equation that we had for a Conservation of charge for Conservation of energy and then the way all this ends up playing nicely with Lorenz transformations is that the spatial components  <math><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> are conservation of the i<span style="font-size:58%;vertical-align:super">th</span> momentum and that's really the way this thing is defined at the level of Special relativity, it's consistent with treatments you'll find for example in <a class="Internet20link" href="https://en.wikipedia.org/wiki/Fluid_mechanics">Fluid mechanics</a> and so on and we'll make connections shortly to try to see how this fits in but fundamentally we're just looking for a way to express conservation of energy and momentum for continuous matter.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now there's another property which is even less obvious but the Stress-energy tensor can always be taken to be symmetric in the two indices. Now in <a class="Internet20link" href="https://en.wikipedia.org/wiki/Quantum_field_theory">Quantum field theory</a> you sometimes define energy and momentum with <a class="Internet20link" href="https://en.wikipedia.org/wiki/Noether&apos;s_theorem">Noether's theorem</a> and you find it's not symmetric and then you improve it by making it symmetric by adding total derivatives such that you still have these interpretations. In Fluid mechanics it just is symmetric. When we include gravity we're going to find in fact that <a class="Internet20link" href="https://en.wikipedia.org/wiki/Einstein_field_equations">Einstein's equation</a> requires it to be symmetric and so if you argue with me about whether it's symmetric or not ultimately I'm going to say well just wait we're going to use this to motivate Einstein's equation but Einstein's equation is correct, it's a correct theory of nature at the scales we can measure and so fundamentally it's gravity that tells you what Stress-energy is, that's how you fundamentally measure what energy momentum stress and all those things are of an object it's how it couples to the gravitational field so that's what I'll fall back to if you have objections to these claims.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now let me make some of this a little more plausible so first of all let's think about <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup></mrow></math> so what is the way we've defined it <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup></math> is the spatial part of the energy density four-vector thingy the analogous thing to the charge current four-vector so this thing is flux of energy in the i<span style="font-size:58%;vertical-align:super">th</span> direction but what is this thing <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup></math> ? By our definition down here well, now we've got an <math><mi>i</mi></math> in the second index and so we're talking about the i<span style="font-size:58%;vertical-align:super">th</span> momentum but we have a zero in the first index so that's referring to just the density of momentum just like the <math><msup><mi>J</mi><mn>0</mn></msup></math> referred to the density of current so this is just the i<span style="font-size:58%;vertical-align:super">th</span> momentum density just by the definitions I've written down and so this is very natural, this is how we think about momentum in elementary physics, if there's some energy moving in some direction some flux in the <math><mi>x</mi></math> direction we'd say there is momentum in the <math><mi>x</mi></math> direction and so this symmetry is very natural.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now the <math><mrow><mi>i</mi><mi>,</mi><mi>j</mi></mrow></math> components, it's a little harder to think about the symmetry and you can really go down a rabbit hole asking Continuum mechanics books or Fluid mechanics books why the stress tensor is symmetric, there are various answers to that and ultimately I think the relevant statement here is you can make it symmetric and that's extremely natural and it's going to motivate General relativity and then we're going to turn around and say General relativity proves that the right thing to talk about is a symmetric Stress-energy momentum tensor. Well, the theorem can't be incorrect but is it the incorrect way to define energy and momentum? Yes, I think fundamentally the answers you get for energy and momentum will depend on your special choices of total derivatives that you included but the action isn't varying up to a total derivative but depending on how you write the Lagrangian you'll get different answers for another currents associated with time translations and space translations whereas if you just define it by coupling to gravity you get a unique answer.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now I'm going to do exactly what I said and say the complete argument is the correct equation of nature which we'll get to in a couple weeks is Einstein's equation and as a consequence of Einstein's equation that Stress-energy is symmetric and in fact conserved you get that out of gravity as well you have to trust me about a lot, I mean Physics is ultimately an experimental science and you do want to derive laws from as few axioms as possible but gravity is so fundamental Einstein's equations is really going to be one of those axioms, I'm just thinking in a way some people are familiar with to motivate that but ultimately the logic goes the other way.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">The world says in Special relativity, for continuous matter, energy and momentum are described by a symmetric conserved tensor. That's not going to help you derive that the symmetric conserve tensor is the right thing, it's just part of the theory and if Walt doesn't explain it that there's no explanation except for Gravity itself I mean, this seems unsatisfying but it shouldn't be, you want to explain the less fundamental things in terms of the more fundamental things not the other way around often it's discovered in reverse, you first play around with the less fundamental because that's experimentally accessible and then someone like Einstein grubs it the more fundamental makes a guess and then it's experimentally confirmed and now you say we start with that more fundamental result about gravity and derive the rest from it. It's like this was Quantum mechanics too, this is a bit of a tangent but if you've struggled with “understanding” Quantum mechanics and you find that very hard, it's usually because you're trying to explain Quantum mechanics in terms of Classical mechanics which is impossible and backwards like Quantum mechanics is the fundamental theory. The confusing and hard thing is explaining Classical mechanics in terms of Quantum mechanics so that's an analogous statement, in gravity everything is crystal clear, I promise when we get to Einstein's equation you'll see instantly and we'll emphasize how it gives you the symmetric conserved Stress energy of everything in the Universe.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Well, I've introduced it in terms of upstairs indices that is there physical meaning there's certainly mathematical meaning in the sense that I want to regard the components of … so for example if I set this one to zero, 1<span style="font-size:58%;vertical-align:super">st</span> index of <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> , I want to have upstairs indices remaining so that I can regard it as a four-vector not a one-form, analogously to the charge current four-vector so yeah there's physical meaning but ultimately we'll freely raise and lower the indices as we like. Now let's think about how this relates to some things we know so first of all let the traditional way of thinking about naming these terms is, let's think about it as a big matrix:</p>
+    <p class="Standard"> </p>
+    <p class="Standard"><img alt="Image1" class="frameGraphics" id="Image1graphic" src="Video 12 Stress-energy tensor-img/Video 12 Stress-energy tensor-img001.svg" style="margin-left:9.6px;margin-right:9.6px;margin-top:0;margin-bottom:2.8704px;border:1.0px solid #000000;padding:1.9296px;width:329.5232px;height:197.84958px;float:left" />Up here in the <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> component, that's just energy density in some frame so these are all frame dependent notions but the claim is this thing transforms like a good tensor so we put energy density up here in the <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> component and we can think of these terms here and these terms here since it's symmetric we might as well just think about it as momentum density so the three terms here are momentum density and similarly here this is also momentum density and then what goes here well this is the stress tensor so that's maybe not so helpful if you haven't studied this object in Continuum mechanics or something so let's think about the stress tensor like this so now let's think about what this term is <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup></math> so the second component is <math><mi>x</mi></math> so it has something to do with <math><mi>x</mi></math> -momentum and the first component is <math><mi>x</mi></math> so it's like the <math><mi>x</mi></math> -current of <math><mi>x</mi></math> -moment so <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup></math> is the <math><mi>x</mi></math> -current of <math><mi>x</mi></math> -momentum so I can draw the same picture I drew for the <math><mi>x</mi></math> current of charge a little earlier. I took a little patch of area, I said it's normal to the <math><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover></math> direction and I thought about how much charge was going through this surface. Well <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup></math> is telling us how much <math><mi>x</mi></math> -momentum is going through this surface which is a little different because of this <math><mi>x</mi></math> -momentum. One difference is, if the charge current, if you had a 100 plus charges moving to the right at some speed and 100 minus charges moving to the left at some speed that would be zero charge current because those plus charges carried charge to the right those other plus charges carry charge to the left and there's no net flux. If we're asking about the momentum, well the ones moving that way are carrying <math><mi>x</mi></math> -momentum that way positive <math><mi>x</mi></math> -momentum that way but the ones moving this way are now carrying negative <math><mi>x</mi></math> -momentum this way which is the same as positive <math><mi>x</mi></math> -momentum that way so it's actually counting both, that's a difference so it's really counting the total amount of momentum that's moving around in this patch of area.</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mi>J</mi><mi>x</mi></msup><mo stretchy="false">⋅</mo><mtext>Area</mtext></mrow><mrow><mspace width="0.5em"></mspace><mo stretchy="false">=</mo><mspace width="0.5em"></mspace></mrow><mtext>Current thru surface</mtext></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText7">9</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">If you think about the units, well it's supposed to be we had an equation up here where we did this thing for <math><mi>J</mi></math> we said <a href="#seqrefText7">(9)</a> was the amount of charge through the surface so here it should be:</p>
+    <p class="Standard"> </p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup><mo stretchy="false">⋅</mo><mtext>Area</mtext></mrow><mrow><mspace width="0.5em"></mspace><mo stretchy="false">=</mo><mspace width="0.5em"></mspace></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mtable><mtr><mtd><mtext>Amount of x-momentum</mtext></mtd></mtr><mtr><mtd><mtext>per unit time</mtext></mtd></mtr></mtable></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(10)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It's momentum per unit time through the surface so <math><mi>x</mi></math> -momentum but what is this? When you talk about the change in the <math><mi>x</mi></math> momentum per unit time per unit area that's just the pressure so <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup></math> is pressure. Questions? Yeah, so this should be an arbitrarily small little surface just like current density refers to an infinitesimal point. Force per unit area so this … so if you think of forces as <math><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>p</mi></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mrow></math> , change in momentum, this is like <math><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>p</mi></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>t</mi></mrow></mrow></math> but we want to think of force as more of an emergent thing. We want to just talk about energy and momentum.</p>
+    <p class="Standard"> </p>
+    <p class="Standard" style="margin-left:48.0px;margin-right:48.0px;background-color:transparent;text-indent:0">Note that in the “force per unit area” version we think about the force coming from just one side (e.g. from elastic particle collisions), whereas in the “momentum flux” version we count momentum passing through in both directions. These are consistent because a colliding particle provides an impulse of *twice* its x-momentum to the surface it collides with.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">That's why that's pressure and <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>y</mi><mi>y</mi></mrow></msup></math> would also be pressure and <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>z</mi><mi>z</mi></mrow></msup></math> would also be pressure and these are the traditional names for it but a civil engineer making a bridge would not call these pressure, someone know what a civil engineer someone working with bars and so forth would call <math><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>x</mi></mrow></msup><mi>,</mi><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>y</mi><mi>y</mi></mrow></msup><mi>,</mi><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>z</mi><mi>z</mi></mrow></msup></mrow></math> , it's not sheer, those will be off diagonal components and the strain has to do with the like the response I think that's part of the stress tensor, we could think about it as force per unit area. Suppose I took this object, a stylus, and I pressed really hard and I compressed it so that would mean that if you stuck something in there it would feel squeezed on there would be force per unit area so that would be compression or if you pulled on it, it would be tension, tension is one of the first forces you learn about when you do freshman physics, there's always these wires that carry tension and so forth so that's described by a diagonal component of the stress tensor.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now the other thing that can happen in a fluid you could have viscosity so when the fluid it could be that like when this part of the fluid wants to flow up it drags some other fluid with it so that's now a force per unit area in the up direction but between neighboring fluid elements in the side direction so that's an off-diagonal element of the stress energy tensor and so you might call that the effects of viscosity but the traditional name for the off diagonal elements are shear so it's interesting that we've adopted the Fluid mechanics names for the diagonal elements namely pressure but the mechanical engineer's name for the off diagonal elements namely shear and shear is also important, look I'm holding up a bar, well, why isn't it falling? Why isn't this side falling to the ground? Gravity's pulling it down, well there's a shear force from a neighboring element holding it up, it's the only reason this pen doesn't fall so that's an off diagonal force, off diagonal element rather of the stress tensor.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Maybe I should draw a picture for shear <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mi>x</mi><mi>y</mi></mrow></msup></math> here or <math><mi>x</mi></math> -current of <math><mi>y</mi></math> -momentum if you like so there the picture is we're interested in the current in the <math><mover accent="true"><mi>x</mi><mo stretchy="false">^</mo></mover></math> direction but now there's a <math><msup><mi>p</mi><mi>y</mi></msup></math> with an up or something, we are interested in how much <math><mi>y</mi></math> -momentum would cross that surface per unit time. For completeness let me just write out <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> , we already said that's energy density and <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup></math> which is the same as <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup></math> is momentum density. That's the best I can do with the Stress-energy tensor and I'm not going to claim it's the best anyone can do with the Stress-energy tensor but I honestly think it's pretty close there's just not that much more to say ultimately its importance comes from the fact that it appears in Einstein's equation which we are now just motivating.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now I should say that fluids and bars are not the only kind of matter and you definitely shouldn't think of all energy and momentum in the Universe as being associated with fluids and bars so just as another example, <a class="Internet20link" href="https://en.wikipedia.org/wiki/Electromagnetic_stress–energy_tensor">Electromagnetic stress-energy tensor</a>. I'm not going to write it down, you're going to do a homework problem this week but for example <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> , the energy density is, there's some unit dependent factor, I'm just going to take it to be … and I'll have this in my notes:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup><mo stretchy="false">∝</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mi>E</mi><mn>2</mn></msup><mo stretchy="false">+</mo><msup><mi>B</mi><mn>2</mn></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(11)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Remember this? Energy density and electromagnetic field, that's a real energy density that will gravitate just like any other energy density and it's not somehow associated with matter, it's electric fields and similarly <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup></math> . Now I don't know the normalization though, I might have to write proportional to, let's do proportional to for both of them that'll keep me safe: proportional.</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mn>0</mn></mrow></msup><mo stretchy="false">∝</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mover accent="true"><mi>E</mi><mo stretchy="false">⃗</mo></mover><mo stretchy="false">×</mo><mover accent="true"><mi>B</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mstyle mathcolor="red"><mi>i</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(12)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">There's also <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup></math> and depending on who taught you Electromagnetism they may or may not have included this but it's part of the theory that electromagnetic field carries stress. You add them together, you just count up all the energy and momentum so that's a nice thing about conserved quantities they're additive and the momentum density I think is particularly interesting to think about to divorce yourself of the idea that momentum is somehow mass is moving around, it's really not, you could have static electric and magnetic fields and you'll have momentum density, this is the momentum density of the electromagnetic field so you should think of momentum as just another conserved quantity which is in fact intimately related to energy because energy and momentum mix under Lorenz transformation.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now let's do another example so I guess Electromagnetism was an example but I didn't do it in much detail let's do one that's much simpler that we can write out explicitly so let's just consider a bunch of particles at rest in some frame there's a funny name for this which is actually quite standard, it's dust I think you're supposed to imagine like dust grains on the windowsill or something just sitting there but this is three-dimensional space, the particles are filling space, well it'll be moving in some frame so in this frame, in the rest frame so now that we have this situation where there's a bunch of particles static in some frame where we have a preferred frame, we call that the rest frame so what is the stress energy tensor going to be well we just look up what its components are interpreted as <math><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup></math> was energy density so that's just we're going to call that <math><mi>ρ</mi></math> , that's the mass density because everything's at rest so energy and mass are equal. The <math><mi>ρ</mi></math> is the mass density and in this frame none of this matter is moving so there's no momentum and then there's also no fluxes of momentum, no stress if you like or no pressure and so we have that:</p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mstyle mathsize="12pt"><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mtable><mtr><mtd><mi>ρ</mi></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mstyle></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText11">13</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now what we're going to do is play a game that we're going to play a lot in this class which is we're going to take an equation that really only does that that really only held in one frame and we're going to find a covariant notation, meaning one that will hold in any Lorenz frame so let's introduce the four- velocity <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> , the four-velocity of any of these particles, you can think of it as a fluid four-velocity if you want but they're all just sitting there so in this frame it has components:</p>
+    <p class="Standard"> </p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mn>1</mn><mi>,</mi><mn>0</mn><mi>,</mi><mn>0</mn><mi>,</mi><mn>0</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mspace width="2em"></mspace><mi>,</mi><mspace width="2em"></mspace><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText12">14</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We work that out, maybe too laboriously for such a simple thing last time and if in a frame where a particle is just sitting there it's only moving through time, it's four-velocity is <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> so these equations <a href="#seqrefText11">(13)</a> and <a href="#seqrefText12">(14)</a> hold only in one frame (the rest frame), these are not going to be the equations we want but notice we could instead write:</p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText13">15</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Let's check that so <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>u</mi><mn>0</mn></msup><mrow><msup><mi>u</mi><mn>0</mn></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow></mrow></math> because <math><mrow><msup><mi>u</mi><mn>0</mn></msup><mo stretchy="false">=</mo><mn>1</mn></mrow></math> so that works because that agrees with up there and similarly <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>u</mi><mn>0</mn></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> because <math><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> . That also agrees and similarly <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>j</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> because <math><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> . This equation here in <a href="#seqrefText13">(15)</a> is literally the same equation as the one in <a href="#seqrefText11">(13)</a>, the matrix, but the 1<span style="font-size:58%;vertical-align:super">st</span> equation is tensorial, this equation follows the rules of tensor notation. It's got one upstairs index <math><mi>μ</mi></math> on the left and one upstairs index <math><mi>ν</mi></math> on the right one upstairs index <math><mi>μ</mi></math> on the left, one upstairs index <math><mi>ν</mi></math> on the right so this is valid in any Lorentz frame so it's a very simple trick but we want to think of what we mean by dust as the equation valid in any frame <a href="#seqrefText13">(15)</a> and we would then promote this the four-velocity that doesn't have to be every particle has the same four-velocity, we could just have a different four-velocity at each point in space in our dust fluid and then the Stress-energy tensor would still take this form and  <math><mi>ρ</mi></math> would be the space dependent energy density, rest frame energy density and then <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> would be the fluid four-velocity. It's a super trivial example but in fact you can basically derive the fact that the Universe must be expanding by plugging this in the Einstein's equation. In fact Einstein did that but he was unhappy with it because he didn't want the Universe to be expanding, he added a <a class="Internet20link" href="https://en.wikipedia.org/wiki/Cosmological_constant">Cosmological constant</a> to kill it off and he later called that his biggest blunder because he missed the opportunity to actually predict that the Universe was expanding. There's actually a lot of power in this very simple expression and this is a good approximation, well no, you need <a class="Internet20link" href="https://en.wikipedia.org/wiki/Dark_energy">Dark energy</a> as well but if you didn't know about Dark energy, this would be a good approximation for the dynamics of our Universe today, it's mostly in separated point particles namely <a class="Internet20link" href="https://en.wikipedia.org/wiki/Galaxy_cluster">Galaxy clusters</a> that don't have very much peculiar velocity that are mostly just sitting there, any questions? It's on the homework.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">That's our dust, let's do one more example gonna call it a <a class="Internet20link" href="https://en.wikipedia.org/wiki/Perfect_fluid">Perfect fluid</a>. It's funny how these historical names have value judgments in them I don't know why these fluids are perfect but a Perfect fluid is one described by, not just the rest energy density <math><mi>ρ</mi></math> but also some isotropic pressure <math><mi>p</mi></math> . Many things behave as Perfect fluids including ideal gases so isotropic pressure again in fluid frame so that's how we avoid the fact that pressures are frame dependent, what we mean here is the pressure in the frame of the fluid which is itself a subtle thing to make sense of, you have to define some averaging procedure and in fact even deriving the equations of Fluid mechanics from more fundamental descriptions is quite challenging especially in Special relativity:</p>
+    <p class="Standard"> </p>
+    <table id="Table15table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mstyle mathsize="12pt"><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mtable><mtr><mtd><mi>ρ</mi></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mi>p</mi></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mi>p</mi></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mi>p</mi></mtd></mtr></mtable></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mstyle></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText14">16</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We still put <math><mi>ρ</mi></math> in the spot where the energy density goes but then we put <math><mi>p</mi></math> in the <math><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>x</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>,</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>y</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>,</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>z</mi><mi>,</mi><mi>z</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> components and we put zeros otherwise. This again holds in the fluid frame, one special frame that we single out because we think a fluid has such a frame where the mean velocity is zero for example and then we try to do the same game of finding a tensorial expression and this one is actually a little trickier to find, I'm going to tell it to you and then we'll check it. I also need the … let me write the fluid four- velocity again just so we have it on the screen so it's the same thing the special frame is the one where the fluid for velocity is just <a href="#seqrefText12">(14)</a> so these two equations hold in the frame so now the task is how can we write this top equation for the stress energy tensor using just the ingredients <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> ,  <math><mi>ρ</mi></math> and <math><mi>p</mi></math> and in fact you'll find it's impossible unless you bring in one other ingredient which is the metric. We're really going to have to use the space-time metric now which is fine that's a good tensor we have that around and the answer is going to be that:</p>
+    <p class="Standard"> </p>
+    <table id="Table16table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mi>p</mi></mrow><msup><mi>η</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText15">17</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The space-time metric or inverse metric in this case. When I first saw this I thought it looked crazy and weird and didn't understand it all and I still don't really know like any comforting words for why it looks so different but we just check it so let's do the same thing we did above let's see if it works so let's try <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msup><mi>u</mi><mn>0</mn></msup><mrow><msup><mi>u</mi><mn>0</mn></msup><mo stretchy="false">+</mo><mi>p</mi></mrow><mrow><msup><mi>η</mi><mrow><mn>0</mn><mn>0</mn></mrow></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow></mrow></math> , That one works and let's keep going <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msup><mi>u</mi><mn>0</mn></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mo stretchy="false">+</mo><mi>p</mi></mrow><mrow><msup><mi>η</mi><mrow><mn>0</mn><mstyle mathcolor="red"><mi>i</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> which is what we wanted, we wanted all the off diagonal elements to be 0 and it's manifestly symmetric just from the way we constructed it so we don't have to check <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>i</mi><mi>,</mi><mn>0</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> separately and finally let's do <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>i</mi><mi>,</mi><mi>j</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math>  <math><mrow><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>i</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>j</mi></mstyle></msup><mo stretchy="false">+</mo><mi>p</mi></mrow><mrow><msup><mi>η</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mi>p</mi></mrow><msup><mi>δ</mi><mrow><mstyle mathcolor="red"><mi>i</mi></mstyle><mstyle mathcolor="red"><mi>j</mi></mstyle></mrow></msup></mrow></math> which is also what we wanted because if <math><mrow><mi>i</mi><mo stretchy="false">≠</mo><mi>j</mi></mrow></math> is 0 so those are our off diagonal elements and if <math><mrow><mi>i</mi><mo stretchy="false">=</mo><mi>j</mi></mrow></math> is 1 and we get the same pressure <math><mi>p</mi></math> on the diagonal. This is the game we're going to play over and over and over in the course, we won't do it this thoroughly and slowly every time and there will be homework problems but the name of the game is you take some set of equations that hold just in a special frame where you already have some pre existing notion of the theory you're considering, in this case a Perfect fluid and then you rewrite those in a tensorial way where you only use good tensors like the four-velocity and the metric and you put them together to make a symmetric conserved Stress-energy tensor and this holds in any Lorentz frame simply by the tensor notation that's partly why we work so hard to establish this tensor notation and this tensor notation is going to survive in General relativity and the way we're going to treat Perfect fluids in General relativity is just by plugging this form into Einstein's equation.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">This is for a Perfect fluid and so the previous equation was for a pressure-less fluid. We've done three examples, I didn't really do Electromagnetism I just mentioned it but the idea is with each example you take your theory that you already believe in you write it out in some frame you already believe it, we know that this is the Stress-energy tensor for a Perfect fluid because that's the point, it has isotropic pressure and so forth and we say, well how am I going to write that in the frame in very way so I can use it in Special relativity and ultimately in General relativity and so you just translate this simple looking equation <a href="#seqrefText14">(16)</a> into this more complicated looking equation <a href="#seqrefText15">(17)</a> but the more complicated looking equation is ready to use. In this case it's clear that it is, sometimes you can't, I think in Special relativity you're always OK, in this case you could go through and just write out the general … I'm sure you could prove this as unique and Special relativity, the issue when you promote to General relativity is you can just randomly add terms that are proportional to the space-time curvature and those will go to zero automatically in the flat space time limit and so there is some non-uniqueness in saying what you mean in General relativity there's a notion of minimal substitution which is usually obvious, you don't add any of those terms proportional to curvature and every three will consider has a natural generalization and those are the ones that are assumed to hold as the statement of how fluids or Electromagnetism or whatever behaves in General relativity but in general that's not a fully valid prescription. Usually you go after the idea that it would come from a Lagrangian and then you really do get a unique curve space-time version trying to come up with a General expression.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">It would be nice to directly test for example the way Maxwell's equations are promoted to General relativity is used all the time because … how could it not be? There's so many reasons the Lagrangian framework, the minimal substitution idea but it's never been directly tested. Now these Perfect fluids actually represent a lot more than you might think about as fluids so for example when we get to Cosmology way at the end of the course we'll talk about the fluid with negative pressure equal exactly to the minus of the energy density and that's the Dark energy so it's a fairly flexible framework for discussing things you can plug into Einstein's equations. There's one more thing I should say on the fluids, let's think about energy conservation remember that we asserted that part of the framework is that it must be true <a href="#seqrefText6">(8)</a>, this is conservation of energy and momentum so let's think about what this implies. We can do a little calculation so let's do it in the example of our Perfect fluid up here, let's just start computing, let's see what we've got here so:</p>
+    <p class="Standard"> </p>
+    <table id="Table17table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mtable><mtr><mtd columnalign="left"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mi>p</mi></mrow><msup><mi>η</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mphantom><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></mrow></mphantom><mo stretchy="false">=</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msup><mi>η</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mstyle></msub><mi>p</mi></mrow></mtd></mtr></mtable></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(18)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Hopefully we're back on track now. We want to make some sense of this and the thing to do is basically “take the time and space components”, but we don't want to do it in some specific frame, now we want to do it in the rest frame of the fluid to interpret this in the way you're used to thinking about it and so to do that in a tensorial way, what we really mean is we need to consider the part of this equation proportional to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and perpendicular to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> so the part proportional to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is like the time component in the rest frame and the part perpendicular to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is like the space component in the rest frame. I think I'll have time to show you at least the time component I might put the space component a later homework there's enough already for this week but let's do the time component so the part proportional to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> , well that just means we dot with <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> . Anything that was perpendicular to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> well, that by definition goes away when we dot with <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> so the part proportional to <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> means contract this equation with <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> . It's going to be <math><msub><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msub></math> because that's our free index as you've already pointed out to me so let's do that, so let's take this equation and contract it, let's just be very explicit:</p>
+    <p class="Standard"> </p>
+    <table id="Table18table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow><msup><mi>η</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mstyle></msub><mi>p</mi></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(19)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Recall:  <math><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow></mrow></math> </p>
+    <p class="Standard"> </p>
+    <table id="Table19table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mo stretchy="false">+</mo><mi>p</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow><msup><mi>η</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mstyle></msub><mi>p</mi></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText18">20</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">What about the 3<span style="font-size:58%;vertical-align:super">rd</span> term? This one is going to be a little more interesting here so we have, this is going to turn out to be 0 now that we have contracted with <math><msub><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msub></math> , let me show you why, it also comes from the normalization condition:</p>
+    <table id="Table20table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow><mi>→</mi><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow><mi>→</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mo stretchy="false">+</mo><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>2</mn></mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(21)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">But these are really the same term because we could just, as you showed on the homework, we could just lower this <math><mi>ν</mi></math> and raise this <math><mi>ν</mi></math> you can always do that there's a derivative here but the metric you bring in will commute through the derivative so these are really the same thing. That's a funny little index argument and the more problems you do like this the more this will seem natural but tricks like this are important for doing these kinds of calculations and you'll see some this week so what that tells us is we have <math><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> so the 3<span style="font-size:58%;vertical-align:super">rd</span> term in <a href="#seqrefText18">(20)</a> is in fact 0 and then there was one last term that I left out, this one, the 4<span style="font-size:58%;vertical-align:super">th</span> term in <a href="#seqrefText18">(20)</a>, so we can write that as:</p>
+    <p class="Standard"> </p>
+    <table id="Table21table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msup><mi>η</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mstyle mathcolor="blue"><mi>μ</mi></mstyle></mstyle></msub><mrow><mi>p</mi><mo stretchy="false">=</mo><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mi>p</mi></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText20">22</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We look at this and we see that it just raised the index on <math><msub><mi>u</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msub></math> so we see there's a cancellation of this term <a href="#seqrefText20">(22)</a> and part of the 1<span style="font-size:58%;vertical-align:super">st</span> term of <a href="#seqrefText18">(20)</a>. Now what do we have left of <a href="#seqrefText18">(20)</a>? We have:</p>
+    <p class="Standard"> </p>
+    <table id="Table22table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msub><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msup><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mi>ρ</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mrow><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">−</mo><mi>ρ</mi></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">−</mo><mi>p</mi></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(23)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">What do we have here? Well usually this would be written:</p>
+    <p class="Standard"> </p>
+    <table id="Table23table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mi>p</mi></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(24)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The first two terms can be combined together by the Leibniz rule and maybe we'll move this one to the other side. We're almost to a punchline so remember this was Stress-energy conservation dotted with in finding the component parallel to the four-velocity <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> , components that you would call energy in the fluid frame so to interpret this we can do a non-relativistic limit this will go a little fast because we only have a few minutes. Remember that in general we wrote:</p>
+    <table id="Table24table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mi>γ</mi></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mn>1</mn><mi>,</mi><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">≈</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mn>1</mn><mi>,</mi><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText23">25</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">In the non-relativistic limit because <math><mi>γ</mi></math> will be approximately 1 when <math><mi>v</mi></math> is very small. We'll also have <math><mrow><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mrow><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></mrow><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo stretchy="false">≪</mo><mn>1</mn></mrow></math> . Well, I already used that in deriving this and then the other thing in the non-relativistic limit is <math><mrow><mi>p</mi><mo stretchy="false">≪</mo><mi>ρ</mi></mrow></math> , pressures will be small compared to energy densities, this is basically saying that Kinetic energy is small compared to rest-mass energies, there's a lot more energy in a mass than how fast it would be moving in the non-relativistic limit and so in the non-relativistic limit we get to drop the pressure entirely so in the non-relativistic limit we just have the equation:</p>
+    <p class="Standard"> </p>
+    <table id="Table25table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(26)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Using <a href="#seqrefText23">(25)</a>, we have:</p>
+    <table id="Table26table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mo stretchy="false">∂</mo><mn>0</mn></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>ρ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo stretchy="false">+</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>i</mi></mstyle></msub></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><msup><mi>v</mi><mstyle mathcolor="blue"><mi>i</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(27)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It's from this approximation and if you've done any Fluid mechanics, this is the statement that:</p>
+    <table id="Table27table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"><a class="Internet20link" href="https://en.wikipedia.org/wiki/Continuity_equation">Continuity equation</a>→ <math><mrow><mrow><mfrac><mrow><mo stretchy="false">∂</mo><mi>ρ</mi></mrow><mrow><mo stretchy="false">∂</mo><mi>t</mi></mrow></mfrac><mo stretchy="false">+</mo><mrow><mo stretchy="false">∇</mo><mo stretchy="false">⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mi>ρ</mi><mover accent="true"><mi>v</mi><mo stretchy="false">⃗</mo></mover></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(28)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is sometimes called the Continuity equation and your fluid books will tell you this is conservation of energy and indeed that's what we got it from. That's it for Special relativity, next time we will start talking about gravity.</p>
+  </body>
+</html>

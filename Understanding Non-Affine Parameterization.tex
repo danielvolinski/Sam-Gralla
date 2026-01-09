@@ -1,0 +1,40 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\title{Understanding Non-Affine Parameterization}
+\author{Physics and Geometry Reference}
+\date{December 2025}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+In differential geometry and general relativity, a parameterization of a curve is considered \textbf{non-affine} if the parameter does not scale linearly with the natural arc length or proper time. While an affine parameter $\tau$ ensures a constant "velocity" through spacetime, a non-affine parameter $\lambda$ introduces an acceleration or deceleration relative to the curve's own geometry.
+
+\section{Mathematical Definition}
+A geodesic is traditionally defined by the equation using an affine parameter $s$:
+\begin{equation}
+\frac{d^2x^\mu}{ds^2} + \Gamma^\mu_{\rho\sigma} \frac{dx^\rho}{ds} \frac{dx^\sigma}{ds} = 0
+\end{equation}
+
+If we perform a transformation to a new parameter $\lambda = f(s)$, where $f$ is a non-linear function, the equation of motion transforms into the \textbf{non-affine geodesic equation}:
+\begin{equation}
+\frac{d^2x^\mu}{d\lambda^2} + \Gamma^\mu_{\rho\sigma} \frac{dx^\rho}{d\lambda} \frac{dx^\sigma}{d\lambda} = \kappa(\lambda) \frac{dx^\mu}{d\lambda}
+\end{equation}
+where the term $\kappa(\lambda)$ is defined by:
+\begin{equation}
+\kappa(\lambda) = -\left( \frac{d^2\lambda}{ds^2} \right) \left( \frac{ds}{d\lambda} \right)^2
+\end{equation}
+
+\section{Key Implications}
+\begin{itemize}
+    \item \textbf{Parallel Transport:} In affine parameterization, the tangent vector is parallel-transported ($\nabla_u u = 0$). In non-affine parameterization, the tangent vector points in the same direction but its magnitude changes ($\nabla_u u \propto u$).
+    \item \textbf{Physical Usage:} Non-affine parameters are often used when the parameter of interest is a coordinate time $t$ that does not correspond to the proper time of a particle, or in specialized cosmological models like k-essence.
+    \item \textbf{Null Geodesics:} For light-like paths, any parameter related to an affine parameter by a linear transformation is also affine. Non-affine parameterization is frequently used to describe light rays in expanding universes where the redshift changes the "speed" of the parameter relative to the affine distance.
+\end{itemize}
+
+\end{document}
+

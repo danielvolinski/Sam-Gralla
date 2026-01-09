@@ -1,0 +1,196 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 16.04.2 ] */
+
+/* [wxMaxima: title   start ]
+Video 20 Covariant derivative
+   [wxMaxima: title   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\hypersetup{pdfauthor={Daniel Volinski},
+            pdftitle={Covariant derivative},
+            pdfsubject={General Relativity},
+            pdfkeywords={Sam Gralla}}
+
+Based on Sam Gralla Video
+\href{}
+{Video 20 Covariant derivative}
+
+Written by Daniel Volinski at \href{mailto:danielvolinski@yahoo.es}{danielvolinski@yahoo.es}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+info:build_info()$info@version;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+reset()$kill(all)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+load(linearalgebra)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('itensor,'version)=false then load(itensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+imetric(g)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('ctensor,'version)=false then load(ctensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\mathrm{f}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(f([],[]),μ)=covdiff(f([],[]),μ))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\mathrm{v}^\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(v([],[ν]),μ)=subst([%1=α,ichr2=Γ],rename(covdiff(v([],[ν]),μ))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\omega_\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(ω([ν],[]),μ)=subst([%1=β,ichr2=Γ],rename(covdiff(ω([ν],[]),μ))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\nabla_\nu\mathrm{f}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=β,ichr2=Γ],rename(covdiff(covdiff(f([],[]),μ),ν))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\nu\nabla_\mu\mathrm{f}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=β,ichr2=Γ],rename(covdiff(covdiff(f([],[]),ν),μ))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate difference}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(factor(%th(1)-%th(2)))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\alpha\mathrm{g}_{\mu\nu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(g([μ,ν],[]),α)=subst([%1=β,ichr2=Γ],rename(covdiff(g([μ,ν],[]),α))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\alpha\mathrm{g}^{\mu\nu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(g([],[μ,ν]),α)=subst([%1=β,ichr2=Γ],rename(covdiff(g([μ,ν],[]),α))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\mathrm{T}_{\hphantom{\alpha\beta}\gamma}^{\alpha\beta}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('covdiff(T([-α,-β,γ]),μ)=subst([%1=λ,ichr2=Γ],rename(covdiff(T([-α,-β,γ]),μ))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\Gamma_{\alpha\beta}^\nu$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow('Γ([α,β],[ν])=subst([%1=μ],rename(ev(ichr2([α,β],[ν]),ichr2))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\mu\nabla_\nu\mathrm{v}^\rho$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=α,%2=β,ichr2=Γ],rename(covdiff(covdiff(v([],[ρ]),μ),ν))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $\nabla_\nu\nabla_\mu\mathrm{v}^\rho$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(subst([%1=β,%2=α,ichr2=Γ],rename(covdiff(covdiff(v([],[ρ]),ν),μ))))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate difference}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(expand(%th(1)-%th(2)))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(collectterms(%,v([],[α]),v([],[β])))$
+/* [wxMaxima: input   end   ] */
+
+/* Maxima can't load/batch files which end with a comment! */
+"Created with wxMaxima"$

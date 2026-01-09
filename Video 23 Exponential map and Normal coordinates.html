@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 23 Exponential map and Riemann normal coordinates</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 23 Exponential map and Riemann normal coordinates" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2026-01-01T14:44:04.920982500" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=fSidX_M0hKE&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=23">Video 23 Exponential map and Riemann normal coordinates</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">We've emphasized in this class that there is no position vector in a curved space, vectors don't label finite displacements on the manifold there's no natural vector space structure of the points on the manifold like there is for a flat space but of course a curved space is locally looking flatter and flatter and so there ought to be some version of this construction at least in a neighborhood of a point that's what we're going to talk about next and it's called the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Exponential_map_(Riemannian_geometry)">Exponential map</a> and this construction is going to lead us to a coordinate system called Riemann <a class="Internet20link" href="https://en.wikipedia.org/wiki/Normal_coordinates">normal coordinates</a> in which not only is the metric equal to the flat metric at a point but its first derivative vanishes in accord with our expectations from the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Equivalence_principle">Equivalence principle</a>. To motivate the Exponential map let's remember how things work in a flat space say the flat 2D plane and we can pick some point that would normally be the origin but I'm going to call it <math><mi>P</mi></math> and then we could pick some other point which is going to be the point <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> in this case there's only two coordinates <math><mi>x</mi></math> and <math><mi>y</mi></math> and we insist that we're working in Cartesian coordinates i.e. the metric <math><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></math> is just <math><msub><mi>δ</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></math> , the Euclidean metric and now we can imagine a vector call it <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> pointing from <math><mi>P</mi></math>  to <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and this is the “position vector” and what is <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> ? Well <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> also has the components <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>x</mi><mi>,</mi><mi>y</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> , this is how the map between vectors at the point <math><mi>P</mi></math> and points on the manifold works in a flat space, you just do it in this way so that's the story in flat space.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Let's see how close we can come to doing the same thing in a curved space or a curse space-time so now the cartoon is there's some curved manifold <math><mstyle mathvariant="sans-serif"><mi>M</mi></mstyle></math> and at some given point <math><mi>P</mi></math> , we have the tangent space which we draw as a little flat plane but it's just the tangent space where vectors live and we could still imagine making a vector <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> in that tangent space but the vector <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> no longer points to any particular point on the manifold in the same way the position vector does however what we can use given that we now have the Geodesic equation is that the point <math><mi>P</mi></math> and the vector <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> uniquely determine a Geodesic curve which then goes out along the manifold and what are the equations for that? Well, the initial condition I'm going to call it <math><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> that'll be our Geodesic and the initial condition is just:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi mathvariant="normal">:</mi><mrow><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub><mo stretchy="false">=</mo><msubsup><mi>x</mi><mi>P</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The initial derivative:</p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub><mo stretchy="false">=</mo><msup><mi>k</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText1">2</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The Geodesic equation is a second order differential equation so giving the initial value and the initial derivative will indeed uniquely determine the solution:</p>
+    <p class="Standard"> </p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">These three equations determine the curve <math><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and we use the affinely parameterized Geodesic equation so each choice of <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> gives rise to a curve like this, if this is <math><mover accent="true"><msub><mi>k</mi><mn>1</mn></msub><mo stretchy="false">⃗</mo></mover></math> we could draw another vector <math><msubsup><mi>k</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></math>  that's a different vector in the tangent space at <math><mi>P</mi></math> and that would similarly give rise to a different Geodesic curve that goes off in a different direction another <math><mrow><msubsup><mi>Z</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> for that different choice <math><mover accent="true"><msub><mi>k</mi><mn>1</mn></msub><mo stretchy="false">⃗</mo></mover></math> and so you see that every vector at the point <math><mi>P</mi></math> determines a Geodesic curve and in the position vector construction on the left if you think about it the position vector we drew is just moving along a Geodesic curve from <math><mi>P</mi></math> to the point which is the same thing as going unit affine parameter along that straight line Geodesic and so what we want to do to generalize that in our Exponential map is to pick a special point which is going to be the Exponential map of <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> so this <math><mi>P</mi></math> , this point here is going to be exponential at <math><mi>P</mi></math> acting on <math><mover accent="true"><msub><mi>k</mi><mn>1</mn></msub><mo stretchy="false">⃗</mo></mover></math> and that point, call it <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is given by unit affine parameter so we take our curve,  <math><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> and we evaluate it at <math><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mn>1</mn></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and that is <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> :</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></msub><mo stretchy="false">=</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(4)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">These four equations now determine a special point <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> , I'll call this <math><mrow><msub><mi>E</mi><mi>P</mi></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mrow><msub><mi>k</mi><mn>1</mn></msub></mrow><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><mo stretchy="false">=</mo><msubsup><mi>x</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow></math> because it's the one mapped by <math><msubsup><mi>k</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></math> and then this one here is unit affine parameter along the curve I'll call that <math><mrow><msub><mi>E</mi><mi>P</mi></msub><mrow><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mrow><msub><mi>k</mi><mn>2</mn></msub></mrow><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><mo stretchy="false">=</mo><msubsup><mi>x</mi><mn>2</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow></math> has the coordinates <math><msubsup><mi>x</mi><mn>2</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></math> and so on and so every vector in the tangent space will map to some point on the manifold. Now I'm drawing pictures here as if it all works quite nicely every time but you should keep in mind that the existence theorem for solutions of ordinary differential equations only guarantees that these curves exist for some finite lapse of parameter <math><mi>λ</mi></math> . It could be that for some choice of <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> when you try to extend the resulting curve to <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></math> you actually fail and you run into a singularity before you reach <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></math> and in that case you would not be able to include those vectors <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> in the domain of the Exponential map. However, we do expect because a curved space should be locally flat that there will be a sufficiently small region around the point <math><mi>P</mi></math> and correspondingly a sufficiently small space of vectors <math><mover accent="true"><mi>k</mi><mo stretchy="false">⃗</mo></mover></math> for which this construction always return returns a point and indeed for which it returns a unique point, if you go far enough away from a point <math><mi>P</mi></math> , you could have the situation where the Geodesics actually cross the red one and the green ones start out going in different directions but do that and outside of this region the Exponential map would still be OK but it would not be invertible because it's not one to one and so what we do is we find a sufficiently small region which I'll call this region <math><mstyle mathvariant="sans-serif"><mi>N</mi></mstyle></math> where there exists a unique Geodesic connecting any point in <math><mstyle mathvariant="sans-serif"><mi>N</mi></mstyle></math> with <math><mi>P</mi></math> and that region is called the normal neighborhood. I'm not going to prove that there exists a normal neighborhood it's obvious but it still takes some work to prove but you can imagine that at least if you draw your region sufficiently near <math><mi>P</mi></math> there will be a unique Geodesic connecting every point in this region to <math><mi>P</mi></math> and we can freely talk about the points in this neighborhood as in one-to-one correspondence with vectors at the point <math><mi>P</mi></math> via the Exponential map which by definition is invertible in this neighborhood.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now in flat space-time this construction has a few key properties. First of all we have to be in Cartesian coordinates where the metric is equal to the Euclidean metric here written <math><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub><mo stretchy="false">=</mo><msub><mi>δ</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></mrow></math> . We also have the property that the origin of coordinates is the point <math><mi>P</mi></math> , in other words the coordinates <math><mrow><msubsup><mi>x</mi><mi>P</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> are all zero and then we have the third equation defining the position vector. Now in curved space we won't have Cartesian coordinates but at a point <math><mi>P</mi></math> we can certainly still set the metric equal to what it would have if we were in flat space in this case <math><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub><mo stretchy="false">=</mo><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></mrow></math> . We discussed how this is possible when we defined the signature of a metric, this is just some Linear algebra at the point <math><mi>P</mi></math> and also we can use the freedom to just shift coordinates by constants to make sure that we also have the origin of coordinates:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msubsup><mi>x</mi><mi>P</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(5)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">These are our new barred coordinates for the curve space and the last equation <math><mrow><msup><mi>k</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> , well we'll just flip that around and take that as the definition of our coordinate <math><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> it's just this vector:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText5">6</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's present in the Exponential map, it's really the inverse Exponential map. These coordinates are called Riemann normal coordinates so let's understand this in the curved space suppose we're at this red point here some point on the manifold, it has coordinates <math><msubsup><mi>x</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></math> in our original coordinate system and we want to know what it's Riemann normal coordinates are. Well, first we make sure that at <math><mi>P</mi></math> we've chosen these Riemann normal coordinates so that the metric has the form <math><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></math> and then we ask if we invert the Exponential map to get the vector <math><msubsup><mi>k</mi><mn>1</mn><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></math> and express it in those coordinates where <math><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></math> is <math><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></math> . We get four numbers <math><msubsup><mi>k</mi><mn>1</mn><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></math> and those four numbers are the Riemann normal coordinates of our point here off in the manifold by the bottom equation <a href="#seqrefText5">(6)</a> and you can do that for any point like the green one will the Riemann normal coordinates of the Green point will be <math><msubsup><mi>k</mi><mn>2</mn><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></math> and so on and so forth and so even though it doesn't exactly look like a coordinate transformation here this <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> really is a function of <math><mi>x</mi></math> . The vector <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> is determined by whatever point <math><mi>x</mi></math> you have on the manifold and these conditions together give you a definition of a coordinate system in this normal neighborhood where you can invert the Exponential map. To summarize, the Exponential map at a point <math><mi>P</mi></math> maps you from the tangent space at <math><mi>P</mi></math> the choice of vectors to the normal neighborhood, all the points for which you can find the unique Geodesic and is defined in this way and the associated coordinate system is called Riemann normal coordinates so the Exponential map is the closest thing to a position vector in a curve space-time and the Riemann normal coordinates are the closest thing to Cartesian coordinates. Now you can see, of course, that they are like Cartesian coordinates because well the metric is taking its Minkowski form at the point <math><mi>P</mi></math> but they're even more like Cartesian coordinates which you can suspect from their definition and you can see from a calculation the next thing we're going to show is that near the point <math><mi>P</mi></math> the metric is in Riemann normal coordinates is equal:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub><mo stretchy="false">≈</mo><mrow><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub><mo stretchy="false">+</mo><mstyle mathsize="12pt"><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><msup><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover><mn>2</mn></msup></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mstyle></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Plus, now if you Taylor expanded you'd have a linear in <math><mi>x</mi></math> term with metric derivatives in front but the metric derivatives we're going to show are <math><mn>0</mn></math> at <math><mi>P</mi></math> and so are the actually the first correction is going to be order <math><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><msup><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover><mn>2</mn></msup></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and if you recall our discussion of the Equivalence principle the absence of these Order <math><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> terms, we argued, was telling you something about gravitational forces not really being physical, being coordinate effects that gravity's effect is as a tidal force, differences matter and this is finally the mathematical expression so we're going to go ahead and do the proof now that indeed according to the definition of Riemann normal coordinates the components of the metric have no coordinate derivative at the point <math><mi>P</mi></math> :</p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(8)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's the claim and here's the proof. It's a little subtle but it's quite slick compared to some other proofs you'll find which involve just writing out a bunch of equations and showing there's a solution. The first thing I'm going to do is rewrite some of these equations for the Riemann normal coordinates and the Exponential map and collect them together so in Riemann normal coordinates the Geodesic of the Exponential map, the one through <math><mi>P</mi></math> , satisfy the following equations so first of all what is <math><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></msub></math> , the Riemann normal coordinate components of a Geodesic at the starting point when <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> ? Well,  <math><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></math> is <math><msubsup><mi>x</mi><mi>P</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></math> in general but in the Riemann normal coordinates <math><mrow><msubsup><mi>x</mi><mi>P</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> so the initial condition for a Geodesic and Riemann normal coordinates at point <math><mi>P</mi></math> is that:</p>
+    <p class="Standard"> </p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(9)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we also have a final condition that:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></msub><mo stretchy="false">=</mo><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><msub><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText9">10</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">The coordinates of the point we're talking about but then in Riemann normal coordinates <math><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> now called <math><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> is <math><msup><mi>k</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> so we can write <a href="#seqrefText9">(10)</a> is <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> itself by the equation that started all this off is equal to the tangent vector. We will collect all these equations together so we don't have to keep referring to them and now we can proceed with the proof and the trick is to consider a new function where instead of <math><mi>λ</mi></math> we write it as the product of two parameters <math><mi>ρ</mi></math> and <math><mi>σ</mi></math> and we define a two parameter family of points <math><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> just to distinguish it from <math><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> , still <math><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></math> Riemann normal coordinates but now it's going to depend on both <math><mi>ρ</mi></math> and <math><mi>σ</mi></math> and it's going to be defined as the Riemann normal coordinate curve <math><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> of, well, where it said <math><mi>λ</mi></math>  before we now do <math><mrow><mi>ρ</mi><mi>σ</mi></mrow></math> :</p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mi>,</mi><mi>σ</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo stretchy="false">=</mo><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mi>ρ</mi><mi>σ</mi></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText10">11</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now why is this interesting? Well this curve is an affinely parameterized Geodesic in either <math><mi>ρ</mi></math> for each <math><mi>σ</mi></math> or <math><mi>σ</mi></math> for each <math><mi>ρ</mi></math> , it's symmetric we're going to say in <math><mi>σ</mi></math> for each <math><mi>ρ</mi></math> . Now it's clearly a Geodesic because it's the same curve the only question is constructed from the Geodesic curve <math><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> , the only question is whether <math><mi>σ</mi></math> should be considered an affine parameter. Well, you see this is just replacing the parameter <math><mi>λ</mi></math> with <math><mi>σ</mi></math> times some constant so this is like <math><mi>λ</mi></math> goes to a constant times <math><mi>λ</mi></math> and indeed that preserves the affine parameterization. Let's write out the conditions of this Geodesic so what's its initial condition? This <math><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> viewed as a function of <math><mi>σ</mi></math> at <math><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> . Well we just plug <math><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> here <a href="#seqrefText10">(11)</a> but that's just the same as <math><msub><mrow><mrow><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></math> which is 0. Now let's work out the initial derivative so now we'll have the <math><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>σ</mi></mrow></mrow></math> but since this is a function of <math><mi>σ</mi></math> and <math><mi>ρ</mi></math> , I should really write partial to clarify that <math><mi>ρ</mi></math> is fixed <math><mrow><mrow><mo stretchy="false">∂</mo><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><mi>σ</mi></mrow></mrow></math>  and now I can use the chain rule on this equation to calculate:</p>
+    <p class="Standard"> </p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msub><mrow><mrow><mfrac><mrow><mo stretchy="false">∂</mo><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><mi>σ</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub><mo stretchy="false">=</mo><msub><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>σ</mi></mrow></mfrac><mo stretchy="false">=</mo><msub><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></mrow><mrow><mi>ρ</mi><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(12)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">I'm most interested in evaluating all this at <math><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> and so by the chain rule this gets evaluated at <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> but what is <math><msub><mrow><mrow><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>λ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></msub></math> ? Well it's just <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> <a href="#seqrefText1">(2)</a> and so we in fact have that this term is <math><mrow><mi>ρ</mi><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> and finally let's look at the final condition what is <math><msub><mrow><mrow><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></msub></math> , the affine parameter where we stop for the Exponential map? Well, now we just go back to the definition at <math><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></math> we just get:</p>
+    <p class="Standard"> </p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msub><mrow><mrow><msup><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mrow><mi>σ</mi><mo stretchy="false">=</mo><mn>1</mn></mrow></msub><mo stretchy="false">=</mo><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>ρ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText12">13</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">But this is actually pretty cool because we've actually constructed a new Geodesic <math><mover accent="true"><mi>Z</mi><mo stretchy="false">^</mo></mover></math> that is the Exponential map Geodesic for a new scaled tangent vector <math><mi>ρ</mi></math> times <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> where the parameter is being called <math><mi>σ</mi></math> but it's still just a parameterized Geodesic of the Exponential map and so in Riemann normal coordinates we must have that the final value is equal to the initial derivative, here it's called <math><mi>λ</mi></math> <a href="#seqrefText9">(10)</a> but here <a href="#seqrefText12">(13)</a> it's called <math><mi>σ</mi></math> , it doesn't matter, it has to be that the final value is equal to the initial derivative and so by the right hand sides of these equations these two things have to be equal and what does that tell us? Well look what happens, the hat is gone, we now have <math><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>ρ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> , the original Geodesic curve with the parameter called <math><mi>ρ</mi></math> is now explicitly equal to:</p>
+    <p class="Standard"> </p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>ρ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(14)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is the solution to the Geodesic equation in Riemann normal coordinates and it's just a straight line through the origin, this <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> is a fixed tangent vector and this <math><mi>ρ</mi></math> is just a parameter and it tells you that the Riemann normal coordinates components of your Geodesic just move off in a straight line so that's a neat point that is surprisingly tricky to show but conceptually very appealing and now we just have a calculation left, we can use this to show that indeed the Christoffel symbols, in fact the whole metric derivative vanishes at the point <math><mi>P</mi></math> . Let's see how that goes, we have the solution to the Geodesic equation and in particular we can take the first derivative:</p>
+    <p class="Standard"> </p>
+    <table id="Table15table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText14">15</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">But not just at <math><mi>P</mi></math> where it was by definition of the Exponential map but everywhere in these special coordinates of the normal neighborhood and similarly the second derivative:</p>
+    <p class="Standard"> </p>
+    <table id="Table16table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>ρ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(16)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We can use these conditions in the more general form of the affinely parameterized Geodesic equation, we can expand these out in terms of the Christoffel symbols to get:</p>
+    <p class="Standard"> </p>
+    <table id="Table17table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mn>0</mn><mo stretchy="false">=</mo><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac></mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac><mo stretchy="false">=</mo><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>ρ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(17)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now let's express this in the Riemann normal coordinates so I can put a bar on the indices, this will hold an any coordinate system including the Riemann normal coordinates:</p>
+    <p class="Standard"> </p>
+    <table id="Table18table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mn>0</mn><mo stretchy="false">=</mo><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac></mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac><mo stretchy="false">=</mo><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>Z</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>ρ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></mrow></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>Z</mi><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>ρ</mi></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText17">18</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now I can use these special properties in red here the 1<span style="font-size:58%;vertical-align:super">st</span> term is just 0 and this one is just <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> and this one is just <math><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></math> and so I've concluded that the last term in <a href="#seqrefText17">(18)</a> equals 0.</p>
+    <p class="Standard"> </p>
+    <table id="Table19table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup><msup><mi>k</mi><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mrow><msup><mi>k</mi><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(19)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now it's tempting to conclude that because <math><mi>k</mi></math> is supposed to be arbitrary that the <math><mi mathvariant="normal">Γ</mi></math> 's vanish but actually the <math><mi mathvariant="normal">Γ</mi></math> 's here are evaluated at the point along the Geodesic curve we are considering and that point actually depends on <math><mi>k</mi></math> because the Geodesic curve has the solution <a href="#seqrefText14">(15)</a> so I'm evaluating this Christoffel symbol at <math><mrow><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><mi>ρ</mi></mrow><msup><mi>k</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup></mrow></math> and so it's not independent of <math><mi>k</mi></math> , the point I'm evaluating at depends on <math><mi>k</mi></math> but if I do <math><mrow><mi>ρ</mi><mo stretchy="false">=</mo><mn>0</mn></mrow></math> which is <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> , the point <math><mi>P</mi></math> , the special point we're constructing these coordinates about then I have the equation:</p>
+    <table id="Table20table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mspace width="0.5em"></mspace><msup><mi>k</mi><mstyle mathcolor="blue"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mrow><msup><mi>k</mi><mstyle mathcolor="blue"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(20)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Well, I'm always evaluating at the same <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></math> which is just the point <math><mi>P</mi></math> independent of what was chosen for <math><mi>k</mi></math> and so now I can conclude that indeed because <math><mi>k</mi></math> can be anything and the Christoffel symbol is symmetric in the lower two indices, it must be that for this to be true for all  <math><mi>k</mi></math> 's that the Christoffel symbol itself vanishes at the point <math><mi>P</mi></math> :</p>
+    <table id="Table21table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>α</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>β</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle></msubsup></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(21)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We're almost there we don't have that the metric components vanish but it's just a hop skip in the jump we can use metric compatibility remember that:</p>
+    <p class="Standard"> </p>
+    <table id="Table22table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mn>0</mn><mo stretchy="false">=</mo><msub><mrow><mrow><mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="red"><mover accent="true"><mi>ρ</mi><mo stretchy="false">¯</mo></mover></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mo stretchy="false">=</mo><mrow><msub><mrow><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mover accent="true"><mi>ρ</mi><mo stretchy="false">¯</mo></mover></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mo stretchy="false">−</mo><msub><mrow><mrow><mi mathvariant="normal">Γ</mi></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub></mrow></mrow><mrow><mi mathvariant="normal">g</mi><mo stretchy="false">−</mo><msub><mrow><mrow><mi mathvariant="normal">Γ</mi></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub></mrow><mi mathvariant="normal">g</mi></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(22)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's how we defined this covariant derivative so in particular we can do that in the Riemann normal coordinates and we can expand out the Covariant derivative as partial derivatives plus terms involving <math><mi mathvariant="normal">Γ</mi></math> and <math><mi mathvariant="normal">g</mi></math> and I'm not going to write the indices because I want to do this in Riemann normal coordinates barring all the coordinates and I want to do it at the point <math><mi>P</mi></math> and in that case I have Christoffel symbols in Riemann normal coordinates at the point <math><mi>P</mi></math> which I just showed are vanishing and so finally we conclude that:</p>
+    <table id="Table23table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mrow><mrow><mrow><msub><mo stretchy="false">∇</mo><mstyle mathcolor="red"><mover accent="true"><mi>ρ</mi><mo stretchy="false">¯</mo></mover></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mi>P</mi></msub><mo stretchy="false">=</mo><mn>0</mn></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(23)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard" dir="ltr"> </p>
+    <p class="Standard">All of the coordinate derivatives of the metric in Riemann normal coordinates vanish at the point <math><mi>P</mi></math> and so indeed by the Taylor series we have the claim made at the beginning of the video that:</p>
+    <p class="Standard"> </p>
+    <table id="Table24table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub><mo stretchy="false">=</mo><mrow><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub><mo stretchy="false">+</mo><mstyle mathsize="12pt"><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><msup><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover><mn>2</mn></msup></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mstyle></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(24)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">There exist coordinates and we've constructed, one example, the Riemann normal coordinates where it's equal to <math><msub><mi>η</mi><mrow><mstyle mathcolor="red"><mover accent="true"><mi>μ</mi><mo stretchy="false">¯</mo></mover></mstyle><mstyle mathcolor="red"><mover accent="true"><mi>ν</mi><mo stretchy="false">¯</mo></mover></mstyle></mrow></msub></math> plus not some Order <math><mstyle mathsize="12pt"><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mstyle></math> term but some Order <math><mstyle mathsize="12pt"><mrow><mo stretchy="false">O</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><msup><mover accent="true"><mi>x</mi><mo stretchy="false">¯</mo></mover><mn>2</mn></msup></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mstyle></math> term and this expresses the Equivalence principle as formulated by Einstein.</p>
+    <p class="Standard"> </p>
+  </body>
+</html>

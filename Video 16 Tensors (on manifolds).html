@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 16 Tensors (on manifolds)</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 16 Tensors (on manifolds)" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-12-16T15:14:48.013313800" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=PtXlFgJ3oRY&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=16">Video 16 Tensors (on manifolds)</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">Now that we have vectors we can do all the other tensor stuff and so this is the same so dual vectors those are maps, linear maps from vectors to the reals and we're going to introduce a nice basis so we have our coordinate basis vectors that's <math><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mrow></math> , I should call this a coordinate basis you don't have to use coordinate bases you can use any basis you want but you pretty much almost always do use a coordinate basis it's the most convenient except for some specialized calculations that we won't really do in this class and remember we got a basis of one forms from the basis of vectors by the equation:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mover accent="true"><mi>θ</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msup><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo stretchy="false">=</mo><msubsup><mi>δ</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We're going to do the same thing here but now we have a new notation for <math><msub><mover accent="true"><mi>e</mi><mo stretchy="false">^</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msub></math> , that's just <math><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow></mrow></math> , that's our abstract vector and these things here, we actually already have a name for them, they're actually the gradients of the coordinates:</p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo stretchy="false">=</mo><msubsup><mi>δ</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(2)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">If you think about what the gradient vector does, it answers questions like you give me a vector and I'll tell you how fast the function is changing and the direction represented by your vector so for example if we do the gradient of <math><mi>x</mi></math> , it answers how fast is some function you've given me changing in the <math><mi>x</mi></math> direction <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>x</mi></mrow></math> and if I given in whatever direction you plug in and if I plug in the direction <math><mi>y</mi></math> , well <math><mi>x</mi></math>  doesn't change at all in the <math><mi>y</mi></math> direction so that's why that's zero and how fast does <math><mi>x</mi></math> change in the <math><mi>x</mi></math>  direction? Well, unit speed:</p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>x</mi></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><mi>y</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo stretchy="false">=</mo><mn>0</mn></mrow><mspace width="2em"></mspace><mi>,</mi><mspace width="2em"></mspace><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>x</mi></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><mi>x</mi></mrow></mfrac></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mo stretchy="false">=</mo><mn>1</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">If you like, just imagine I'm naming <math><mi>θ</mi></math> as <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> but it really is the gradient of the coordinate functions. We have our coordinate basis for vectors,  <math><mrow><mo stretchy="false">∂</mo><mo stretchy="false">/</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow></mrow></math> and this is our coordinate basis for dual vectors <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> . I always say these things triumphantly as if I've written the right thing, I assure you in my head it was right, thank you. That's really it, I don't have anything to say more about dual vectors, we went through all that in the context of Special relativity, this is identical. What about tensors? Well same things right multi-linear maps etc., definition is identical, the basis we get is just gotten by tensoring together all these different coordinate bases so for example, I don't want to write out an upper and lower indices or something but I could just do team you knew or something that's an example so the abstract tensor <math><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle></math> :</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mo stretchy="false">=</mo><msubsup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mphantom><mrow><mi>μ</mi><mi>ν</mi></mrow></mphantom><mstyle mathcolor="blue"><mi>α</mi></mstyle></mrow><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msubsup></mrow><mspace width="0.5em"></mspace><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mfrac><mo stretchy="false">⊗</mo><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mfrac><mo stretchy="false">⊗</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(4)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is our abstract tensor, these are our coordinate basis components and these are our abstract coordinate basis elements so again a tensor is, if you like, just something with some upstairs and downstairs indices following all the rules but this is the formal expression as an abstract mathematical object according to the definitions we've given. Now one thing that will change is the transformation law. It's just a lowered index. We will need to think about the tensor transformation law much as we talked about in Special relativity, how vectors transformed one way and one forms another way how do you get their components in a new Lorentz frame now we have this more general notion of any coordinate chart on the manifold and we have these overlap regions where two coordinate systems are valid and we want to know how to write a tensor in one coordinate system in the other coordinate system how to find its components in the new coordinate basis associated with the other coordinate system so here's where we get a lot of mileage out of the definition we used for vector so recall that we had the vector:</p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mi>V</mi><mo stretchy="false">=</mo><msup><mi>V</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mspace width="0.5em"></mspace><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>V</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow><mspace width="0.5em"></mspace><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText4">5</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">From here we do the same game, we say, well we ought to be able to do that in some other coordinate basis associated with some other coordinate system <math><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></math> so now we just have in general some function <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow></math> , it's not a Lorentz transformation and remember these are the overlap maps from <math><msup><mi mathvariant="normal">ℝ</mi><mi>n</mi></msup></math> to <math><msup><mi mathvariant="normal">ℝ</mi><mi>n</mi></msup></math> for the two charts and so these have to be invertible functions so we'll just say smooth, any smooth function from <math><msup><mi mathvariant="normal">ℝ</mi><mi>n</mi></msup></math> to <math><msup><mi mathvariant="normal">ℝ</mi><mi>n</mi></msup></math> and we know how to relate partial derivatives in one coordinate system to another, that's the chain rule from Calculus so we have:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac></mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(6)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">This is just the chain rule for partial derivatives in a slick notation where I can't possibly mess it up because I get to line up the primed indices downstairs and make sure there's one up one down for the unprimed indices so we put this into our equation <a href="#seqrefText4">(5)</a>, I may end up getting the inverse transformation depending on how I wrote this but let's plug this in here <a href="#seqrefText4">(5)</a>, I don't know they're just labels, I mean it's just some map I could have said <math><mi>μ</mi></math> , here I'm saying <math><mi>μ</mi></math> so we put these in and then this one here becomes:</p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><msup><mi>V</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mspace width="0.5em"></mspace><mrow><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>V</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac><mspace width="0.5em"></mspace><mfrac><mo stretchy="false">∂</mo><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">From that one <a href="#seqrefText4">(5)</a> and then these partial derivatives, the basis vectors they're a basis so they're linearly independent so we can peel them off and this implies that:</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msup><mi>V</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><msup><mi>V</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText7">8</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It did get the inverse transformation, doesn't matter we can interchange primed and unprimed. This is the transformation law for the components of a vector if you have the components of a vector in one coordinate basis <math><msup><mi>V</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></math> associated with one coordinate system <math><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></math> , you get the components in another coordinate system by this <a href="#seqrefText7">(8)</a>. It looks like a matrix multiplication and well it is a matrix multiplication does anyone recognize what Matrix? This is <a class="Internet20link" href="https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant">Jacobian matrix</a>, exactly, so we know because we assumed all those overlap maps were smooth we know this thing exists and is invertible so the inverse of it the nice thing about this notation is the inverse of this matrix so exists by assumption and it's written:</p>
+    <p class="Standard"> </p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mfrac></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(9)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">That's the theorem of Calculus, if you like that the inverse Jacobian matrix is the Jacobian of the inverse transformation and the notation just makes it inevitable right if I wanted this equation <a href="#seqrefText7">(8)</a> to hold with the primed and unprimed interchanged this is what I'd end up with and it has to be the inverse for everything to hold together so the notation really prevents screw-ups. They're inheriting a basis from the coordinate system of the manifold and the space of tensors of rank  <math><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mrow><mn>3</mn><mi>,</mi><mn>2</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></math> is some, I don't know, the some three copies of the space and two copies of the dual space I think they call it <a class="Internet20link" href="https://en.wikipedia.org/wiki/Direct_product">Direct product</a> for the spaces, not tensor product although physicists use the same and so that one gets a basis from the coordinate bases tensored together like these ones here. Well, the bundle notion has to do with the fact that there's a separate tangent space at every point on the manifold and so the structure of … if you want to talk about vector fields on the manifold, strictly speaking they live in the tangent bundle which is just the set of all the tangent spaces each point which has to be a bundle because it might only locally be a product, it might not globally be a product so the manifold together with the tangent spaces is the tangent bundle. There are some calculations which are a little easier with non-coordinate bases the most important is something called the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Newman–Penrose_formalism">Newman-Penrose formalism</a> where you have actually two null vectors and two complex null vectors and you use those as your basis that, that really I've never I've never seen anyone profitably use just ordinary or it's a normal frames. I think they might save you some work when you do long calculations but nowadays you do this on a computer anyway so it just doesn't come up too much I will give a homework problem maybe this week I haven't uploaded it yet on exploring the difference between vector calculus and Curvilinear coordinates as you did it using orthonormal bases in E&amp;M and the way you would do that using coordinate bases in General relativity, they are different so the formula is for things like <math><mi>grad</mi></math> ,  <math><mi>curl</mi></math> and <math><mi>div</mi></math> look different in coordinate bases from orthonormal bases.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">That was vectors but you can guess what's going to happen one forms will just transform the opposite way well since I did the primed on the right, let's keep that so we'll have:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msub><mi>ω</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub><mo stretchy="false">=</mo><msub><mi>ω</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msub></mrow><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(10)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Then you just follow the notation, it's some Jacobian matrix and well there's a prime down here so we better put one up here and then this unprimed in the bottom of the derivative counts as a lowered index and it matches and similarly for some other tensor:</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><msubsup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mphantom><mi>μ</mi></mphantom><mstyle mathcolor="red"><mi>α</mi></mstyle><mstyle mathcolor="red"><mi>β</mi></mstyle></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msubsup><mo stretchy="false">=</mo><msubsup><mstyle mathvariant="bold-sans-serif"><mi>T</mi></mstyle><mrow><mphantom><mrow><mi>μ</mi><mi>'</mi></mrow></mphantom><mstyle mathcolor="blue"><mrow><mi>α</mi><mi>'</mi></mrow></mstyle><mstyle mathcolor="blue"><mrow><mi>β</mi><mi>'</mi></mrow></mstyle></mrow><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msubsup></mrow><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>μ</mi><mi>'</mi></mrow></mstyle></msup></mrow></mfrac><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>α</mi><mi>'</mi></mrow></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>α</mi></mstyle></msup></mrow></mfrac><mspace width="0.5em"></mspace><mfrac><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="blue"><mrow><mi>β</mi><mi>'</mi></mrow></mstyle></msup></mrow><mrow><mo stretchy="false">∂</mo><msup><mi>x</mi><mstyle mathcolor="red"><mi>β</mi></mstyle></msup></mrow></mfrac></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(11)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">You'll have the same thing over here with primed and then you just need three Jacobian matrices so I'll ceremoniously write all of them out without any coordinates on them and then I'll just start filling in the coordinates.</p>
+    <p class="Standard"> </p>
+    <p class="Standard"> </p>
+  </body>
+</html>

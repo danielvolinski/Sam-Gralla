@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- Essential Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amsfonts, amssymb, bm}
+\usepackage{geometry}
+\usepackage{hyperref}
+
+% --- Document Setup ---
+\geometry{margin=1in}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=cyan,
+    pdftitle={Geodesic Deviation and the Jacobi Equation}
+}
+
+\title{Mathematical Overview of Geodesic Deviation}
+\author{General Relativity Summary}
+\date{January 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+In the framework of general relativity and differential geometry, \textbf{geodesic deviation} describes how the relative separation between two neighboring geodesics evolves as a function of their affine parameter (e.g., proper time $\tau$). While parallel lines remain equidistant in flat Euclidean space, they naturally converge or diverge in a curved manifold, a phenomenon physically interpreted as \textbf{tidal forces}.
+
+\section{Physical Significance}
+Geodesic deviation is the primary way gravity is locally perceived as curvature rather than a force.
+\begin{itemize}
+    \item \textbf{Free Fall:} Objects in free fall follow geodesics, paths of extremal length in spacetime.
+    \item \textbf{Tidal Acceleration:} If two particles are released near a massive body, their relative acceleration is not caused by an interaction between them, but by the fact that the "straight" paths they follow are converging toward the same center of mass.
+\end{itemize}
+
+\section{The Geodesic Deviation Equation}
+The relative motion of two infinitesimally close geodesics is governed by the \textbf{Jacobi equation}:
+
+\begin{equation}
+    \frac{D^2 \xi^\mu}{d\tau^2} + R^\mu{}_{\nu\rho\sigma} T^\nu \xi^\rho T^\sigma = 0
+\end{equation}
+
+\noindent Where the terms are defined as:
+\begin{itemize}
+    \item $\bm{\xi^\mu}$ \textbf{(Deviation Vector):} The infinitesimal vector connecting two nearby geodesics at equal affine parameter values.
+    \item $\bm{T^\mu}$ \textbf{(Tangent Vector):} The 4-velocity of the reference particle along its geodesic path, defined as $T^\mu = dx^\mu / d\tau$.
+    \item $\bm{R^\mu{}_{\nu\rho\sigma}}$ \textbf{(Riemann Curvature Tensor):} The tensor that encodes the local curvature of spacetime.
+    \item $\bm{\frac{D}{d\tau}}$: The \href{en.wikipedia.org}{covariant derivative}, ensuring the equation remains valid across all coordinate systems.
+\end{itemize}
+
+\section{Formal Concepts}
+\begin{itemize}
+    \item \textbf{Jacobi Fields:} Solutions to the deviation equation are called \href{en.wikipedia.org}{Jacobi fields}. They describe the "push" required to deform one geodesic into another in a family of geodesics.
+    \item \textbf{Focusing Theorem:} If the Ricci curvature is positive, geodesics tend to focus toward one another, potentially leading to the formation of \textbf{conjugate points}.
+    \item \textbf{Measurement:} By measuring the relative acceleration $\frac{D^2 \xi^\mu}{d\tau^2}$ of test particles, an observer can experimentally determine the components of the \href{en.wikipedia.org}{Riemann tensor}.
+\end{itemize}
+
+\end{document}

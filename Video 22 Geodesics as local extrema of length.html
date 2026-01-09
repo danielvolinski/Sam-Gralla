@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-US" xml:lang="en-US" xmlns="http://www.w3.org/1999/xhtml">
+  <!-- This file was converted to xhtml by Writer2xhtml ver. 1.6.1. See http://writer2latex.sourceforge.net for more info. -->
+  <head profile="http://dublincore.org/documents/2008/08/04/dc-html/">
+    <title>Video 22 Geodesics as local extrema of length</title>
+    <meta charset="UTF-8" />
+    <meta content="" name="description" />
+    <meta content="Sam Gralla" name="keywords" />
+    <link href="http://purl.org/dc/elements/1.1/" rel="schema.DC" />
+    <meta content="Video 22 Geodesics as local extrema of length" name="DC.title" />
+    <meta content="General Relativity, Sam Gralla" name="DC.subject" />
+    <meta content="" name="DC.description" />
+    <meta content="Daniel Volinski" name="DC.creator" />
+    <meta content="2025-12-30T10:38:17.831005100" name="DC.date" />
+    <meta content="en" name="DC.language" />
+    <style media="all" type="text/css">
+      body {font-family:'Liberation Serif',serif;font-size:16.0px;max-width:800px;margin-left:auto;margin-right:auto}
+      a:link {color:#000080;text-decoration:underline}
+      a:visited {color:#800000;text-decoration:underline}
+      a.Internet20link:link {color:#000080;text-decoration:underline}
+      a.Internet20link:visited {color:#800000;text-decoration:underline}
+      p.Standard {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+      p.TableContents {margin-left:0;margin-right:0;margin-top:0;margin-bottom:0;border:none;padding:0;font-size:16.0px}
+    </style>
+    <script async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" type="text/javascript"></script>
+  </head>
+  <body dir="ltr">
+    <p class="Standard"><a class="Internet20link" href="https://www.youtube.com/watch?v=A5eWas9VZg4&amp;list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&amp;index=22">Video 22 Geodesics as local extrema of length</a></p>
+    <p class="Standard"> </p>
+    <p class="Standard">In the last 25 minutes I'm going to do a calculation that is not really part of the main course material but it's just something you should see and it's another way of defining Geodesics as local extrema. In general I don't do the calculus of variation stuff but this one is instructive and I'm going to do the example of a time-like Geodesic in Lorentzian space-time so remember Lorentzian just means our signature is <math><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow><mi>,</mi><mn>1</mn><mi>,</mi><mn>1</mn><mi>,</mi><mn>1</mn></mrow></mrow><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></math> so the metric we want for relativity and time-like means the tangent vector is time-like, it has negative norm and so the proper time elapse, the analog of length is:</p>
+    <p class="Standard"> </p>
+    <table id="Table1table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mi>τ</mi><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><msqrt><mrow><mrow><mo stretchy="false">−</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow></msqrt></mrow></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(1)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">With the tangent vector twice, integrated over <math><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></math> so we had this formula in flat space-time where it said, you knew well which was sent <math><mi>η</mi></math> to <math><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></math> and this promotes it to curve space-time so this is a useful formula if you're trying to re-derive the results of “Interstellar” where they go near a <a class="Internet20link" href="https://en.wikipedia.org/wiki/Black_hole">Black hole</a> and lots of time elapses well you know lots of time in infinity elapses then you need this formula to reproduce the results of that movie and so on but here we're going to think of it as helping us define Geodesics so this is a functional from a curve, this is a map so functional is a map from some larger</p>
+    <p class="Standard">set of points to numbers so it takes a curve to a number and the number is the proper time elapsed.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">Let's try to do this calculation, I always get this wrong so I'm really going to stare at my notes today so we need to use the Calculus of variations where the claim is that we're going to get the Geodesic equation if we locally extremize this functional and so what we're supposed to do is vary it so for <math><mrow><mi>δ</mi><mi>τ</mi></mrow></math> we're going to need to do the variation of what's inside here so we always assume the endpoints are fixed in this game so our variation can go through the integral. We just have this complicated thing so I'm going to get first the derivative of the complicated thing first the derivative of the square root:</p>
+    <p class="Standard"> </p>
+    <table id="Table2table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><mi>τ</mi></mrow><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><mfrac><mn>1</mn><mrow><mn>2</mn><msqrt><mrow><mrow><mo stretchy="false">−</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow></msqrt></mrow></mfrac></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><mrow><mi>δ</mi><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">−</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">−</mo><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac></mrow></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText1">2</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now what is this <math><mrow><mi>δ</mi><mi mathvariant="normal">g</mi></mrow></math> ? Well, we can expand that out as well we want things in terms of <math><mrow><mi>δ</mi><mi>x</mi></mrow></math> , that's the way this game works so this is the same thing as, by the chain rule:</p>
+    <p class="Standard"> </p>
+    <table id="Table3table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></mrow><mo stretchy="false">=</mo><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(3)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We don't even have the Covariant derivative in this framework, we're just extremizing this functional, the derivatives that show up are ordinary derivatives and I guess I'll put the minus so I don't forget it. Now these two terms I claim on the right here are actually the same so I don't know if this is intuitive to you yet but basically what you want to do is relabel the indices so call rename <math><mi>μ</mi></math> to <math><mi>ν</mi></math> and <math><mi>ν</mi></math> to <math><mi>μ</mi></math> and that'll swap them over here so the right hand sides are the same but now you have <math><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></math> but the metric is symmetric so it's the same as <math><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>ν</mi></mstyle><mstyle mathcolor="red"><mi>μ</mi></mstyle></mrow></msub></math> so this is really a factor of two times those terms and now the trick is after we varied and you have to do this after you vary or you can get into trouble, we're now going to pick a fun parameter, now we're going to use, so this equation up here <a href="#seqrefText1">(2)</a> was any parameter <math><mi>λ</mi></math> , now we're going to use a specific parameter and this is where the notation gets a little confusing <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mi>τ</mi></mrow></math> where <math><mi>τ</mi></math> is now the proper time of the background trajectory. The picture you have in mind for Calculus of variations. I'll draw them up now since this is time-like is there's some background trajectory here so this is <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>τ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> not this <math><mi>τ</mi></math> the <math><mi>τ</mi></math> at the bottom <a href="#seqrefText1">(2)</a> where it's the background trajectory <math><mi>τ</mi></math> this is the full <math><mi>τ</mi></math> so you always have this business in Calculus of variations where after you vary anything with a <math><mi>δ</mi></math> becomes a variation, anything without becomes a background quantity so there's a background <math><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>τ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and then you know you're imagining other nearby curves that have something here which is <math><mrow><msup><mrow><mi>δ</mi><mi>x</mi></mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>τ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> and we regard those as functions of the background <math><mi>τ</mi></math> so if you haven't done much of this calculation in Calculus of variations this might be a bit hard to follow but feel free to ask questions.</p>
+    <p class="Standard"> </p>
+    <p class="Standard">This thing down here? Well I mean that <math><mi>δ</mi></math> is a derivative so we can just use the chain rule on it we can have <math><mi>δ</mi></math> act on the coordinates.  <math><mi mathvariant="normal">g</mi></math> it depends on <math><mi>x</mi></math> so everything in this curve is evaluated at <math><mrow><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mi>λ</mi></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math> so <math><mi mathvariant="normal">g</mi></math> has <math><mi>x</mi></math> dependence so when we vary it, we do the derivative of <math><mi mathvariant="normal">g</mi></math> times the variation of what's inside and what's inside is <math><mi>x</mi></math> ,  <math><mi mathvariant="normal">g</mi></math> is a function of <math><mi>x</mi></math> so we use this parameter <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mi>τ</mi></mrow></math> and now I'm going to introduce a notation we had in Special relativity and we'll keep using in General relativity which is that when we're using proper time the derivative with respect to the proper time is called the four velocity:</p>
+    <p class="Standard"> </p>
+    <table id="Table4table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>λ</mi></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mo stretchy="false">≝</mo><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mspace width="2em"></mspace><mi>,</mi><mspace width="2em"></mspace><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msub><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText3">4</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Then <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> has the property that it's inner product with itself is <math><mrow><mo stretchy="false">−</mo><mn>1</mn></mrow></math> so that's something we introduced in Special relativity and we'll use it in General relativity as well, it follows directly from the fact that you use <math><mi>τ</mi></math> as the parameter and again you guys did this back in week one of the course so if it looks obscure we can go study that so now that I've done that I can start simplifying <a href="#seqrefText1">(2)</a>:</p>
+    <p class="Standard"> </p>
+    <table id="Table5table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><mi>τ</mi></mrow><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">−</mo><mn>2</mn></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText4">5</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">See this factor out front is now totally gone because of this trick <a href="#seqrefText3">(4)</a>, now that I've used the proper time for my background trajectory anything in this calculation without a <math><mi>δ</mi></math> on it is now the background trajectory, now that I've used the proper time <math><mrow><mi>λ</mi><mo stretchy="false">=</mo><mi>τ</mi></mrow></math> , this whole thing in the square root is just <math><mrow><mo stretchy="false">+</mo><mn>1</mn></mrow></math> so this red equation means this thing is going to <math><mrow><mo stretchy="false">+</mo><mn>1</mn></mrow></math> . Does the metric also just lower and raise indices? Yes, if I didn't say that I should have be raising lower indices with the curve metric in exactly the same way. It is just a definition and it's the only one you could choose because the curve metric everything we do in curved space has to relate back to flat space in the special case of flat space. Our square root is gone by this trick and it definitely helps, I mean you can do it keeping the square root in but you'll end up with a much more complicated equation which will end up being the non-affinely parameterized Geodesic equation but this way we'll get a nice one but it's still a bit of work so the square root is gone but we still have all this stuff in here so the first term with our simplification where <math><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></math> is the background trajectories for velocity and then from the other two terms which are the same, we will have <a href="#seqrefText4">(5)</a>. Now I've commuted the <math><mi>λ</mi></math> derivative with the variation. Now what do we do with this mess of non-covariance stuff? Next we're going to integrate by parts:</p>
+    <p class="Standard"> </p>
+    <table id="Table6table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><mi>τ</mi></mrow><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mn>2</mn></mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">]</mo></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(6)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We can discard boundary terms because that's how you do it in this game, you fix the endpoints of your curve and the first term is then the same and then we're going to notice that, of course:</p>
+    <p class="Standard"> </p>
+    <table id="Table7table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mspace width="0.5em"></mspace><mtext>because</mtext><mspace width="0.5em"></mspace><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup><mo stretchy="false">=</mo><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac></mrow><mspace width="0.5em"></mspace><mtext>by the chain rule</mtext></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(7)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Why when you integrate by parts is it still under the integral? When physicists say integrate by parts, we just mean use the Leibniz rule, you don't do the boundary if you're thinking of doing the integral use the Leibniz rule and the vanishing of the boundary terms, that's the key point, I mean it's just part of the way everything is set up. Let's keep working on this, let's notice that the last term here can be expanded</p>
+    <p class="Standard"> </p>
+    <table id="Table8table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><mi>τ</mi></mrow><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mo stretchy="false">+</mo><mn>2</mn></mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><mrow><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mo stretchy="false">+</mo><mn>2</mn></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(<a id="seqrefText7">8</a>)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we're going to have to see everything magically collect together so we can do one more thing here which is we can notice that:</p>
+    <table id="Table9table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mo stretchy="false">=</mo><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>ν</mi></mstyle></mrow></msub></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(9)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">I've now deviated enough from my notes that I'm really going to need your help. Now I think it's going to be convenient probably to write everything out <a href="#seqrefText7">(8)</a>. Every term nicely has a <math><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> factored out so we're going to be able to go way down here and write <math><mrow><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow><mspace width="0.5em"></mspace><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> . Now let's get our indices consistent, these were <math><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="red"><mi>μ</mi></mstyle></msup></mrow></math> 's but our first one we had a <math><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="red"><mi>α</mi></mstyle></msup></mrow></math> so we're going to have to relabel that <math><mi>α</mi></math> so we're going to call it <math><mi>μ</mi></math> and then what I guess what I'll do is I'll change the <math><mi>μ</mi></math> and the <math><mi>ν</mi></math> to <math><mi>α</mi></math> and <math><mi>β</mi></math> so this is the first term I've just relabeled some indices and now I've got some more terms. I've got:</p>
+    <p class="Standard"> </p>
+    <table id="Table10table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mrow><mi>δ</mi><mi>τ</mi></mrow><mo stretchy="false">=</mo><mrow><mo stretchy="false">∫</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><mrow><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup><mo stretchy="false">+</mo><mn>2</mn></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><mo stretchy="false">+</mo><mn>2</mn></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mi>δ</mi><msup><mi>x</mi><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msup></mrow><mspace width="0.5em"></mspace><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(10)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now we should be able to pull out factors of <math><mi>u</mi></math> here so this is going to be true for any curve so because it's true for any curve in this Calculus of variations game we get to conclude that this thing must vanish</p>
+    <p class="Standard">so for any variation about the curve the integral vanishes because the variation is arbitrary the integrand vanishes so then I'm just going to write that down and I'm going to write it as:</p>
+    <p class="Standard"> </p>
+    <table id="Table11table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mn>2</mn><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">=</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="red"><mi>μ</mi></mstyle></msub></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup><mo stretchy="false">−</mo><mn>2</mn></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>ν</mi></mstyle></mrow></msub><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="blue"><mi>ν</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(11)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Now it's starting to look almost like an equation for the curve which is what we set out to do, get an equation for <math><mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>ν</mi></mstyle></msup></mrow><mo stretchy="false">/</mo><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mrow></math> so all I need to do is hit both sides with an inverse metric <math><msup><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="red"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow></msup></math> on both sides and then let's see what happens, I think I probably want to do some index relabeling we should probably change this <math><mi>ν</mi></math> to <math><mi>β</mi></math> so this becomes:</p>
+    <p class="Standard"> </p>
+    <table id="Table12table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>γ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><msup><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow></msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">−</mo><mn>2</mn></mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(12)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">It's looking simple but not quite there and now the trick is, we notice and you had to do this on your homework when you did the Maxwell problem I made you redo a while ago we use our tricks, we notice that this thing <math><mi>α</mi></math> ,  <math><mi>β</mi></math> is symmetric under interchanging <math><mi>α</mi></math> and <math><mi>β</mi></math> which means we get to freely</p>
+    <p class="Standard">interchange <math><mi>α</mi></math> and <math><mi>β</mi></math> in this parenthesis thing that's multiplying it so I can write this as:</p>
+    <p class="Standard"> </p>
+    <table id="Table13table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>γ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><msup><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="red"><mi>γ</mi></mstyle></mrow></msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mrow><mrow><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>μ</mi></mstyle></msub><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>α</mi></mstyle></msub></mrow><mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow></msub><mo stretchy="false">−</mo><msub><mo stretchy="false">∂</mo><mstyle mathcolor="blue"><mi>β</mi></mstyle></msub></mrow><msub><mi mathvariant="normal">g</mi><mrow><mstyle mathcolor="blue"><mi>μ</mi></mstyle><mstyle mathcolor="blue"><mi>α</mi></mstyle></mrow></msub></mrow></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(13)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Anyone recognize this? It's the <a class="Internet20link" href="https://en.wikipedia.org/wiki/Christoffel_symbols">Christoffel symbol</a> so at long last, I'll hold you two extra minutes to</p>
+    <p class="Standard">beat triumphant here at long last after this huge mess of derivatives things finally collapsed into something covariant because what do we have this is exactly:</p>
+    <p class="Standard"> </p>
+    <table id="Table14table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>γ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">=</mo><mrow><mo stretchy="false">−</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow><mstyle mathcolor="red"><mi>γ</mi></mstyle></msubsup></mrow></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(14)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">We have:</p>
+    <table id="Table15table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mrow><mfrac><mrow><mstyle mathvariant="sans-serif"><msup><mi>d</mi><mn>2</mn></msup></mstyle><msup><mi>x</mi><mstyle mathcolor="red"><mi>γ</mi></mstyle></msup></mrow><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><msup><mi>τ</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="false">+</mo><msubsup><mi mathvariant="normal">Γ</mi><mrow><mstyle mathcolor="blue"><mi>α</mi></mstyle><mstyle mathcolor="blue"><mi>β</mi></mstyle></mrow><mstyle mathcolor="red"><mi>γ</mi></mstyle></msubsup></mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>α</mi></mstyle></msup><mrow><msup><mi>u</mi><mstyle mathcolor="blue"><mi>β</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(15)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">Which is exactly the Christoffel form, if you go back in your notes of the perfectly covariant equation:</p>
+    <p class="Standard"> </p>
+    <table id="Table16table" style="margin-top:0;margin-bottom:0;width:664.80005px;border-collapse:separate;border-spacing:0;table-layout:fixed">
+      <tbody>
+        <tr>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:583.6032px">
+            <p class="TableContents" style="text-align:center"> <math display="block"><mrow><mfrac><mstyle mathvariant="sans-serif"><mi>D</mi></mstyle><mrow><mstyle mathvariant="sans-serif"><mi>d</mi></mstyle><mi>τ</mi></mrow></mfrac><mrow><msup><mi>u</mi><mstyle mathcolor="red"><mi>γ</mi></mstyle></msup><mo stretchy="false">=</mo><mn>0</mn></mrow></mrow></math> </p>
+          </td>
+          <td style="border:none;padding:3.6671999px;vertical-align:middle;width:66.528px">
+            <p class="TableContents" style="text-align:right">(16)</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="Standard"> </p>
+    <p class="Standard">After this long mess coordinate calculations it collapsed down to this beautiful form which it had to because we knew this was the right math for describing invariant statements and now you know Geodesics are also local extrema of length, thank you for your patience.</p>
+    <p class="Standard"> </p>
+  </body>
+</html>

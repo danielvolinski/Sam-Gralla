@@ -1,0 +1,353 @@
+/* [wxMaxima batch file version 1] [ DO NOT EDIT BY HAND! ]*/
+/* [ Created with wxMaxima version 16.04.2 ] */
+
+/* [wxMaxima: title   start ]
+Video 12 Stress-energy tensor
+   [wxMaxima: title   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\hypersetup{pdfauthor={Daniel Volinski},
+            pdftitle={Stress-energy tensor},
+            pdfsubject={General Relativity},
+            pdfkeywords={Sam Gralla}}
+
+Based on Sam Gralla Video
+\href{https://www.youtube.com/watch?v=c_zuOeO6CMs&list=PL_nDDP_T5JegDBFMCx4e96KO59yKqtU2c&index=12}
+{Video 12 Stress-energy tensor}
+
+Written by Daniel Volinski at \href{mailto:danielvolinski@yahoo.es}{danielvolinski@yahoo.es}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+info:build_info()$info@version;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+reset()$kill(all)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+load(linearalgebra)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('itensor,'version)=false then load(itensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+imetric(g)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+if get('ctensor,'version)=false then load(ctensor)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: page break    ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Minkowski metric} $\eta_{{\color{red}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+η:matrix([-1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1])$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Define metric in ctensor}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ζ:ct_coords:[t,x,y,z]$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+dim:length(ct_coords)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+lg:η$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+cmetric()$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Lower one index} $u_{\color{red}\nu}=\mathrm{g}_{{\color{blue}\mu}{\color{red}\nu}}u^{\color{blue}\mu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:O([ν],[])=g([μ,ν])*I([],[μ]))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+Lower:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Lower one index} $u_{\color{red}\nu}=\mathrm{g}_{{\color{blue}\mu}{\color{red}\nu}}u^{\color{blue}\mu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+O:[0,0,0,0]$
+I:[1,0,0,0]$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(Lower)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+ldisplay(O)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate} $u^{\color{blue}\mu}u_{\color{blue}\mu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+I.O;
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: page break    ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate Stress energy tensor formula for Pressure-less fluid}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+kill(T_1,D_1,O,u)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Tensorial equation}
+$\mathrm{T}_1^{{\color{red}\mu}{\color{red}\nu}}=
+\rho u^{\color{red}\mu} u^{\color{red}\nu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:T_1([],[μ,ν])=ρ*u([],[μ])*u([],[ν]))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+SET1:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Derivative of Stress energy tensor}
+$\partial_{\color{blue}\mu}
+\mathrm{T}_1^{{\color{blue}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:D_1([],[ν])=idiff(T_1([],[μ,ν]),μ))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+DIFF_1:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Initialize}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+T_1:zeromatrix(dim,dim)$
+D_1:[0,0,0,0]$
+u:[1,0,0,0]$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Evaluate} $\mathrm{T}_1^{{\color{red}\mu}{\color{red}\nu}}=
+\rho u^{\color{red}\mu}u^{\color{red}\nu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(SET1)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Display} $\mathrm{T}_1^{{\color{red}\mu}{\color{red}\nu}}=
+\rho u^{\color{red}\mu}u^{\color{red}\nu}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ldisplay(T_1)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Evaluate} $\partial_{\color{blue}\mu}
+\mathrm{T}_1^{{\color{blue}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(DIFF_1)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Display} $\partial_{\color{blue}\mu}
+\mathrm{T}_1^{{\color{blue}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ldisplay(D_1)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: page break    ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Calculate Stress energy tensor formula for Perfect fluid}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+kill(T_2,D_2,O,u)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Tensorial equation}
+$\mathrm{T}_2^{{\color{red}\mu}{\color{red}\nu}}=
+(\rho+p)u^{\color{red}\mu}u^{\color{red}\nu}+
+p\eta^{{\color{red}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:T_2([],[μ,ν])=(ρ+p)*u([],[μ])*u([],[ν])+p*g([],[μ,ν]))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+SET2:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Derivative of Stress energy tensor}
+$\mathrm{T}_2^{{\color{red}\mu}{\color{red}\nu}}=
+(\rho+p)u^{\color{red}\mu}u^{\color{red}\nu}+p\eta^{{\color{red}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ishow(Eq:D_2([],[ν])=idiff(T_2([],[μ,ν]),μ))$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: input   start ] */
+DIFF_2:ic_convert(Eq)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Initialize}
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+T_2:zeromatrix(dim,dim)$
+D_2:[0,0,0,0]$
+u:[1,0,0,0]$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Evaluate}
+$\mathrm{T}_2^{{\color{red}\mu}{\color{red}\nu}}=
+(\rho+p)u^{\color{red}\mu}u^{\color{red}\nu}+
+p\eta^{{\color{red}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(SET2)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Display}
+$\mathrm{T}_2^{{\color{red}\mu}{\color{red}\nu}}=
+(\rho+p)u^{\color{red}\mu}u^{\color{red}\nu}+
+p\eta^{{\color{red}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ldisplay(T_2)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Evaluate}
+$\partial_{\color{blue}\mu}
+\mathrm{T}_2^{{\color{blue}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ev(DIFF_2)$
+/* [wxMaxima: input   end   ] */
+
+/* [wxMaxima: comment start ]
+TeX:
+
+\textbf{Display} $\partial_{\color{blue}\mu}
+\mathrm{T}_2^{{\color{blue}\mu}{\color{red}\nu}}$
+
+   [wxMaxima: comment end   ] */
+
+/* [wxMaxima: input   start ] */
+ldisplay(D_2)$
+/* [wxMaxima: input   end   ] */
+
+/* Maxima can't load/batch files which end with a comment! */
+"Created with wxMaxima"$
